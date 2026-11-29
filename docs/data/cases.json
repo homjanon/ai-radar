@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28 08:10",
+ "updated": "2026-11-29 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -15,6 +15,34 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1260635#reply1",
+   "title": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK",
+   "titleEn": "",
+   "summary": "开源Android输入法TypeFree v3.9.3采用原生C++ librime与Kotlin架构。集成独立进程端侧推理，支持离线Qwen 0.8B润色及8款离线ASR，同时支持Gemini等云端API直连。",
+   "type": "移动 App",
+   "topic": "开源权重",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-29",
+   "score": 9.3,
+   "rel": 8,
+   "firstSeen": "2026-11-29"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1260543#reply0",
+   "title": "[开源] 受 Hermes 启发，做了个会记经验的 AI 浏览器插件",
+   "titleEn": "",
+   "summary": "受Hermes启发的开源AI浏览器插件Page Agent Lite，支持AI在网页自动填表、点击及翻页。具备本地记忆功能，能复用历史任务经验，在实验室安全练习测试中得分95，主打轻量与稳定。",
+   "type": "浏览器插件",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-29",
+   "score": 9.0,
+   "rel": 8,
+   "firstSeen": "2026-11-29"
+  },
   {
    "url": "https://www.v2ex.com/t/1259844#reply0",
    "title": "开源了一个能打电话、边聊边干的 Personal Agent，手机上能独立跑，求拍砖",
@@ -44,6 +72,20 @@
    "firstSeen": "2026-11-28"
   },
   {
+   "url": "https://www.v2ex.com/t/1260651#reply0",
+   "title": "little singapura 19 世纪新加坡背景的 3D 贸易 rpg，全由 gemini 4 carbon 写成",
+   "titleEn": "",
+   "summary": "作者完全使用 Gemini 4 carbon 生成了19世纪新加坡背景的3D贸易RPG，未手写代码。游戏包含复杂物理逻辑、5章剧情及多场景互动，并详细记录了AI在造型、物理碰撞上的多次失败与调试过程。",
+   "type": "其他",
+   "topic": "Agent 应用",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-29",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2026-11-29"
+  },
+  {
    "url": "https://vending-bench-game.flo.st",
    "title": "Vending Bench：面向 AI Agent 的开放式商业基准游戏",
    "titleEn": "Show HN: Vending Bench – The Game",
@@ -56,6 +98,20 @@
    "score": 8.7,
    "rel": 9,
    "firstSeen": "2026-11-28"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1260649#reply1",
+   "title": "做了个工具，出门后也能用手机接着处理 Codex、Claude Code、DSH 和 Antigravity 的任务",
+   "titleEn": "",
+   "summary": "开发名为 CX 远程助手的工具，允许用户通过手机浏览器连接运行在电脑上的 Codex 或 Claude Code 等 Agent 实例。支持查看任务进度、继续对话及补充指令，实现移动端的代码开发接管。",
+   "type": "其他",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-29",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-11-29"
   },
   {
    "url": "https://www.v2ex.com/t/1260116#reply0",
@@ -84,6 +140,20 @@
    "score": 8.4,
    "rel": 8,
    "firstSeen": "2026-11-28"
+  },
+  {
+   "url": "https://trylanes.com",
+   "title": "Lanes：通过 Computer-Use Agent 自动化 GTM 获客",
+   "titleEn": "Show HN: Lanes, computer-use agents that find your first users",
+   "summary": "Lanes 利用 Computer-Use Agent 自动寻找目标用户、调研背景并从 Gmail 发送个性化冷邮件，支持 A/B 测试与自动去重，覆盖全链路 GTM。",
+   "type": "Agent 工作流",
+   "topic": "Agent 应用",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-11-29",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-11-29"
   },
   {
    "url": "https://www.v2ex.com/t/1260460#reply0",
@@ -196,20 +266,6 @@
    "score": 8.3,
    "rel": 6,
    "firstSeen": "2026-11-24"
-  },
-  {
-   "url": "https://huggingface.co/spaces/MiniMaxAI/minimax-h3-image",
-   "title": "Spaces 应用：MiniMaxAI/minimax-h3-image",
-   "titleEn": "",
-   "summary": "Hugging Face Spaces 应用，技术栈为 Gradio，点赞 387，创建于 2026-11-09，为 MiniMax 图像生成模型官方或社区演示。",
-   "type": "模型与推理",
-   "topic": "模型演示",
-   "block": "HF Spaces",
-   "src": "apps",
-   "lastSeen": "2026-11-28",
-   "score": 7.2,
-   "rel": 9,
-   "firstSeen": "2026-11-28"
   },
   {
    "url": "https://keepplain.com/blame",
@@ -562,20 +618,6 @@
    "firstSeen": "2026-11-20"
   },
   {
-   "url": "https://xsquads.ai",
-   "title": "XSquads：知识工作者的自主 AI 代理团队",
-   "titleEn": "Show HN: XSquads– Set a mission, agents work on it autonomously in your harness",
-   "summary": "XSquads 定位为知识工作的生产力倍增器，允许用户设定任务后由多角色 AI 代理（如增长负责人、内容写手、线索研究员）在本地文件上自主执行。用户可审查结果，覆盖营销、运营等场景，旨在减轻重复性办公负担。",
-   "type": "Agent 工作流",
-   "topic": "Agent 工作流",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-21",
-   "score": 7.1,
-   "rel": 8,
-   "firstSeen": "2026-11-21"
-  },
-  {
    "url": "https://www.v2ex.com/t/1256266#reply0",
    "title": "我用 10 天，把 Super-agent 架构做成了一个 7×24 小时在线的产品",
    "titleEn": "",
@@ -756,20 +798,6 @@
    "score": 7.4,
    "rel": 8,
    "firstSeen": "2026-11-18"
-  },
-  {
-   "url": "https://github.com/holmesworcester/karaoke-is-all-you-need/",
-   "title": "Karaoke Is All You Need：AI 生成卡拉 OK 演示",
-   "titleEn": "Show HN: Karaoke Is All You Need",
-   "summary": "作者利用 Astra 模型一次性生成可演唱的卡拉 OK 伴奏，仅需微调美学细节。项目包含 Agent 技能定义文件，展示了大模型在音乐音频生成任务中的一次成功率及具体应用路径。",
-   "type": "内容生成",
-   "topic": "AI 应用",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-19",
-   "score": 7.1,
-   "rel": 8,
-   "firstSeen": "2026-11-19"
   },
   {
    "url": "https://www.reddit.com/r/SideProject/comments/1xy2xw0/speeku_a_fully_offline_brazilian_portuguese/",
@@ -1752,20 +1780,6 @@
    "firstSeen": "2026-11-01"
   },
   {
-   "url": "https://bisimia.com",
-   "title": "Bisimia：浏览器内运行的 TLA+ 模型检查环境",
-   "titleEn": "Show HN: Bisimia – A TLA+ environment that runs in the browser",
-   "summary": "基于 GraalVM 在浏览器本地运行真实 TLC 引擎，实现 TLA+ 规格编写与模型检查。相比 CheerpJ 方案，中位性能提升 22 倍，最高达 70 倍，保持与官方工具行为一致。",
-   "type": "Web 应用",
-   "topic": "形式化验证",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-06",
-   "score": 7.1,
-   "rel": 6,
-   "firstSeen": "2026-11-06"
-  },
-  {
    "url": "https://github.com/TheWariend/CleanSlate",
    "title": "CleanSlate：支持共享程序记忆的多平台AI工作区",
    "titleEn": "Show HN: Open-source AI workspace with shared procedural memory",
@@ -2212,20 +2226,6 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-10-25"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1253024#reply0",
-   "title": "用 Rust 做了个跨 Mac / Windows / Linux 的轻量、优雅的电脑屏幕使用时间记录工具",
-   "titleEn": "",
-   "summary": "开发者用 Rust 开源 Hindsight，跨平台后台记录应用活动，内存占用低于 40MB。支持本地/云端 AI 自动生成日报、对话查询时长，以及屏幕文字 OCR 搜索。提供插件市场，允许用户分享自制插件和主题。",
-   "type": "桌面工具",
-   "topic": "开源工具",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-30",
-   "score": 7.1,
-   "rel": 6,
-   "firstSeen": "2026-10-30"
   },
   {
    "url": "https://huggingface.co/spaces/black-forest-labs/flux-3-image-klein",
