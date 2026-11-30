@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29 08:10",
+ "updated": "2026-11-30 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -15,6 +15,20 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1260780#reply0",
+   "title": "让 AI agent 远程控制另一台电脑：RockDesk，一句话把活派到你的电脑、服务器和开发板",
+   "titleEn": "",
+   "summary": "RockDesk 是面向 AI Agent 的远程控制工具，支持终端、文件传输及串口 USB 转发。提供 18 个 MCP 工具，实测目录挂载性能优于 SSHFS，支持通过自然语言跨设备分发任务。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-30",
+   "score": 9.0,
+   "rel": 9,
+   "firstSeen": "2026-11-30"
+  },
   {
    "url": "https://www.v2ex.com/t/1260635#reply1",
    "title": "开源了一款 Android 原生双引擎输入法 TypeFree v3.9.3：C++ librime + 独立进程端侧离线语音/Qwen 润色 + BYOK",
@@ -44,6 +58,20 @@
    "firstSeen": "2026-11-29"
   },
   {
+   "url": "https://www.v2ex.com/t/1260791#reply0",
+   "title": "把 Chrome 已存的地址和账号做成了跨 Claude / Antigravity / DSH 通用的本地钥匙串加密记忆库：agent-autofill",
+   "titleEn": "",
+   "summary": "开源 agent-autofill 工具将 Chrome 数据转化为本地加密 MCP 服务，支持跨 AI Agent 自动填充。通过无明文匹配和密钥链技术，在保护隐私的同时实现多平台账号管理，仅限 macOS。",
+   "type": "CLI 工具",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-30",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2026-11-30"
+  },
+  {
    "url": "https://www.v2ex.com/t/1259844#reply0",
    "title": "开源了一个能打电话、边聊边干的 Personal Agent，手机上能独立跑，求拍砖",
    "titleEn": "",
@@ -56,6 +84,20 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-11-26"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1260795#reply0",
+   "title": "开源电脑“屏幕使用时间” Hindsight 更新到 v0.13：多台电脑合并统计、本地 AI 写日报、灵动岛与插件，官网可直接试玩",
+   "titleEn": "",
+   "summary": "Hindsight v0.13 更新支持多设备数据合并及本地 AI 日报生成。新增分类过滤与隐私设置，集成灵动岛插件。基于 Rust 开发，低内存占用，提供在线交互预览，方便用户在浏览器中直接体验其时间追踪功能。",
+   "type": "桌面工具",
+   "topic": "开源工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-30",
+   "score": 8.5,
+   "rel": 7,
+   "firstSeen": "2026-11-30"
   },
   {
    "url": "https://www.v2ex.com/t/1260446#reply0",
@@ -114,6 +156,20 @@
    "firstSeen": "2026-11-29"
   },
   {
+   "url": "https://www.v2ex.com/t/1260781#reply0",
+   "title": "facebook-mod/muse-scripts 让 ai 管群，muse bot 先出报告，你点头才动手",
+   "titleEn": "",
+   "summary": "开源 Facebook 群管脚本支持 muse bot 自动扫描垃圾与重复内容，生成待处理报告。脚本默认预览模式，需人工确认后执行，并处理 ID 匹配陷阱，提供 demo 供无环境用户测试。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-11-30",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-11-30"
+  },
+  {
    "url": "https://www.v2ex.com/t/1260116#reply0",
    "title": "os-optics v0.14.0 版本更新",
    "titleEn": "",
@@ -156,6 +212,20 @@
    "firstSeen": "2026-11-29"
   },
   {
+   "url": "https://folio-eta-bay-59.vercel.app",
+   "title": "Show HN：Folio通过语音使用Claude记录笔记",
+   "titleEn": "Show HN: Folio – Take notes with Claude, using only your voice",
+   "summary": "Folio是一款免费笔记应用，将笔记存为Google Drive文本文件，支持通过MCP连接ChatGPT、Claude等模型直接读取和编辑笔记内容。",
+   "type": "其他",
+   "topic": "Agent 应用",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-11-30",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-11-30"
+  },
+  {
    "url": "https://www.v2ex.com/t/1260460#reply0",
    "title": "一个把你几 k GitHub star 利用起来的工具",
    "titleEn": "",
@@ -182,6 +252,20 @@
    "score": 10.0,
    "rel": 9,
    "firstSeen": "2026-11-21"
+  },
+  {
+   "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+   "title": "Spaces 应用：dlouapre/looped-transformers",
+   "titleEn": "",
+   "summary": "dlouapre 发布的 looped-transformers 模型应用，采用 Docker 容器化部署。该应用主要展示循环 Transformer 架构的推理能力，于 2026 年 11 月创建，获赞 82。",
+   "type": "模型与推理",
+   "topic": "论文方法",
+   "block": "HF Spaces",
+   "src": "apps",
+   "lastSeen": "2026-11-30",
+   "score": 7.3,
+   "rel": 8,
+   "firstSeen": "2026-11-30"
   },
   {
    "url": "https://github.com/kunko-ai-labs/judge-audit",
@@ -364,20 +448,6 @@
    "score": 7.7,
    "rel": 8,
    "firstSeen": "2026-11-25"
-  },
-  {
-   "url": "https://github.com/octelium/cordium",
-   "title": "Cordium：基于 Kubernetes 的无密钥安全远程访问沙箱平台",
-   "titleEn": "Show HN: Sandbox platform on Kubernetes for secure remote access without secrets",
-   "summary": "Cordium 是一个自托管的开源沙箱平台，利用 Octelium ZTNA 客户端实现基于身份的“无密钥”安全访问，使沙箱内应用无需持有凭据即可连接上游资源。",
-   "type": "其他",
-   "topic": "基础设施",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-27",
-   "score": 7.1,
-   "rel": 6,
-   "firstSeen": "2026-11-27"
   },
   {
    "url": "https://www.v2ex.com/t/1258961#reply1",
@@ -3530,20 +3600,6 @@
    "firstSeen": "2026-10-05"
   },
   {
-   "url": "https://rhyvenai.com",
-   "title": "Rhyven：面向 Agent 的市场平台",
-   "titleEn": "Show HN: Rhyven – A marketplace for agents",
-   "summary": "开发者创建 Rhyven 市场，旨在为 AI Agent 提供专用应用接口。针对现有 MCP 缺乏统一性及依赖人类 UI 的问题，构建面向 Agent 的服务，优化终端用户体验，提升 Agent 间协作效率。",
-   "type": "Agent 工作流",
-   "topic": "Agent 生态",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-08",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-10-08"
-  },
-  {
    "url": "https://huggingface.co/hirundo-io/Qwen3.6-35B-A3B-Westernized",
    "title": "Qwen 3.6 西方化版本：面向美国企业的模型优化",
    "titleEn": "Show HN: We Westernized Qwen for US enterprise use",
@@ -3724,20 +3780,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-10-02"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1246443#reply1",
-   "title": "做了个 Claude Code 多账号路由工具：撞上限自动切账号",
-   "titleEn": "",
-   "summary": "开发者发布工具解决 Claude Code 5小时限额问题，支持多账号订阅、API key 和中转站切换，实现自动化路由管理。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-05",
-   "score": 7.2,
-   "rel": 8,
-   "firstSeen": "2026-10-05"
   },
   {
    "url": "https://www.reddit.com/r/SideProject/comments/1wtrl7v/every_halloween_our_game_studio_tries_to_do/",
@@ -3936,20 +3978,6 @@
    "firstSeen": "2026-10-01"
   },
   {
-   "url": "https://www.reddit.com/r/SideProject/comments/1ww8tkn/i_built_an_mcp_to_make_meta_pixel_capi_one_less/",
-   "title": "Tyton MCP 营销追踪工具",
-   "titleEn": "I built an MCP to make Meta Pixel + CAPI one less headache after launch",
-   "summary": "Tyton 是一个 MCP 服务器，连接 AI Agent 以自动化配置 Meta Pixel 和 CAPI。该工具旨在解决追踪设置复杂及重复计数问题，帮助开发者在广告投放后快速修复追踪故障并简化营销数据链路。",
-   "type": "效率工具",
-   "topic": "营销自动化",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-10-03",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-10-03"
-  },
-  {
    "url": "https://www.v2ex.com/t/1245909#reply1",
    "title": "用 Claude 做了个开源五子棋，接入 Rapfi 当最终 BOSS，欢迎来挑战",
    "titleEn": "",
@@ -4103,20 +4131,6 @@
    "rel": 8
   },
   {
-   "url": "https://www.reddit.com/r/SideProject/comments/1wuig0r/i_built_a_tool_that_finds_tests_which_can_never/",
-   "title": "Captain Obvious：查找无效测试的 AI 工具",
-   "titleEn": "I built a tool that finds tests which can never fail",
-   "summary": "Captain Obvious 是一款 MIT 许可的开源工具，用于检测 TypeScript 和 Python 测试中的恒真断言和无效检查。扫描器具有确定性且不调用模型，包含可复用的 Agent 技能。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-10-01",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-10-01"
-  },
-  {
    "url": "https://github.com/linuztx/alter-zero",
    "title": "Alter Zero：面向终端的高效编码与安全 Agent",
    "titleEn": "Show HN: Alter Zero – RAM-efficient agent for coding, security and automation",
@@ -4199,19 +4213,6 @@
    "score": 7.3,
    "rel": 7,
    "firstSeen": "2026-09-29"
-  },
-  {
-   "url": "https://www.reddit.com/r/SideProject/comments/1wt641g/looking_for_1020_genai_developers_to_test_a/",
-   "title": "AnshinGPT：面向 LLM 应用的运行时安全 API 招募测试",
-   "titleEn": "Looking for 10–20 GenAI developers to test a runtime security API",
-   "summary": "AnshinGPT 寻找 10-20 家团队测试其运行时安全 API，该 API 可扫描 LLM 及 RAG 应用的提示注入、越狱及数据泄露风险。测试期间提供免费 API 额度及直接技术支持，旨在通过实战破坏测试优化检测准确率。",
-   "type": "模型与推理",
-   "topic": "安全合规",
-   "block": "r/SideProject",
-   "lastSeen": "2026-09-29",
-   "firstSeen": "2026-09-29",
-   "score": 7.2,
-   "rel": 7
   }
  ]
 }
