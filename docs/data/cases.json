@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30 08:10",
+ "updated": "2026-12-01 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -42,6 +42,20 @@
    "score": 9.3,
    "rel": 8,
    "firstSeen": "2026-11-29"
+  },
+  {
+   "url": "https://github.com/PocketLLM/pocketllm-lite",
+   "title": "PocketLLM Lite：支持离线运行 GGUF 模型的开源 Android 应用",
+   "titleEn": "Show HN: PocketLLM Lite – open-source Android app that runs GGUF models offline",
+   "summary": "开源 Android 应用通过 llama.cpp 在本地运行 GGUF 模型，支持 Hugging Face 权重下载及连接 Ollama 等本地服务，内置工具可执行设备上下文搜索及短信起草等操作。",
+   "type": "移动 App",
+   "topic": "模型与推理",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-01",
+   "score": 8.7,
+   "rel": 8,
+   "firstSeen": "2026-12-01"
   },
   {
    "url": "https://www.v2ex.com/t/1260543#reply0",
@@ -226,6 +240,20 @@
    "firstSeen": "2026-11-30"
   },
   {
+   "url": "https://www.v2ex.com/t/1261047#reply2",
+   "title": "GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads 全平台覆盖的 MCP",
+   "titleEn": "",
+   "summary": "OCTER 团队发布广告 MCP，覆盖六大主流广告平台。支持在 WorkBuddy、Claude Code 等 AI 环境中通过自然语言查询花费、转化数据。MCP 接入永久免费，提供只读权限选项，可生成周报复盘。",
+   "type": "其他",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-01",
+   "score": 7.4,
+   "rel": 8,
+   "firstSeen": "2026-12-01"
+  },
+  {
    "url": "https://www.v2ex.com/t/1260460#reply0",
    "title": "一个把你几 k GitHub star 利用起来的工具",
    "titleEn": "",
@@ -240,6 +268,20 @@
    "firstSeen": "2026-11-28"
   },
   {
+   "url": "https://github.com/brianlee0113/hire-your-mck",
+   "title": "Hire Your McK：麦肯锡前顾问开发的 AI 咨询演示文稿生成工具",
+   "titleEn": "Show HN: Hire Your McK – I left McKinsey and built an AI version of myself",
+   "summary": "该 Claude Skill 将研究简报转化为麦肯锡风格 PPT，支持故事线构建、可编辑图表及来源追踪，生成演示文稿的同时附带 Excel 工作表记录每页数据源。",
+   "type": "Agent 工作流",
+   "topic": "Agent 工作流",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-01",
+   "score": 7.2,
+   "rel": 7,
+   "firstSeen": "2026-12-01"
+  },
+  {
    "url": "https://www.v2ex.com/t/1258680#reply1",
    "title": "开源一个 Agent 长期记忆系统：262k 多跳 48.3%，高于 CAR 论文报告的 41%",
    "titleEn": "",
@@ -252,20 +294,6 @@
    "score": 10.0,
    "rel": 9,
    "firstSeen": "2026-11-21"
-  },
-  {
-   "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
-   "title": "Spaces 应用：dlouapre/looped-transformers",
-   "titleEn": "",
-   "summary": "dlouapre 发布的 looped-transformers 模型应用，采用 Docker 容器化部署。该应用主要展示循环 Transformer 架构的推理能力，于 2026 年 11 月创建，获赞 82。",
-   "type": "模型与推理",
-   "topic": "论文方法",
-   "block": "HF Spaces",
-   "src": "apps",
-   "lastSeen": "2026-11-30",
-   "score": 7.3,
-   "rel": 8,
-   "firstSeen": "2026-11-30"
   },
   {
    "url": "https://github.com/kunko-ai-labs/judge-audit",
@@ -3334,20 +3362,6 @@
    "firstSeen": "2026-10-08"
   },
   {
-   "url": "https://www.shpyrd.io",
-   "title": "Shpyrd：面向AI时代的智能云平台",
-   "titleEn": "Show HN: Shpyrd – A new type of cloud for AI era",
-   "summary": "Shpyrd 旨在解决 AI 生成应用的上架难题，提供一键添加登录、内置 Postgres/Valkey 数据库及备份服务，支持从 Git 或本地文件夹部署，并具备自动休眠功能以降低闲置成本。",
-   "type": "其他",
-   "topic": "云服务",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-12",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-10-12"
-  },
-  {
    "url": "https://github.com/abird-ai/agentc",
    "title": "agentc：小于 1MB 的静态无 libc 可嵌入 Rust Agent",
    "titleEn": "Show HN: agentc: <1mb static/no-libc, minimal, embeddable agent with Rust/C API",
@@ -3444,20 +3458,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-10-08"
-  },
-  {
-   "url": "https://github.com/rahimnathwani/mailbox-viewer",
-   "title": "Mailbox Viewer：基于静态文件与本地解析的 FOIA 邮件发布方案",
-   "titleEn": "Show HN: Mailbox Viewer – publish FOIA email dumps as a static Gmail-like site",
-   "summary": "工具将 PST 或 mbox 邮件解析为 Parquet 并生成嵌入，部署于 R2 静态托管。浏览器通过 DuckDB-WASM 利用 HTTP 范围请求解析数据，免后端即可支持大规模邮件检索与重建。",
-   "type": "Web 应用",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-11",
-   "score": 7.2,
-   "rel": 6,
-   "firstSeen": "2026-10-11"
   },
   {
    "url": "https://ototo.dev/",
