@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02 08:10",
+ "updated": "2026-12-03 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -15,6 +15,34 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1261717#reply1",
+   "title": "[开源] NearSide：或许首个纯手机本地闭环的 Personal Agent（iOS / Android）",
+   "titleEn": "",
+   "summary": "Nova Personal Agent v1.1.0 发布，主打纯手机本地闭环，利用 iSH/PRoot 运行 Linux 及端侧模型，支持离线语音与文件操作，数据不出手机，兼顾隐私与算力。",
+   "type": "移动 App",
+   "topic": "端侧 Agent",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-03",
+   "score": 10.0,
+   "rel": 9,
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1261728#reply0",
+   "title": "[开源] cospan: 让 Codex、Claude Code 与 AGY 互相协作",
+   "titleEn": "",
+   "summary": "开源工具 cospan 作为异步编排层，连接 Codex、Claude Code 等 Agent，通过原生 Headless CLI 实现跨平台调度，支持在单一界面内调用不同模型与订阅优势。",
+   "type": "CLI 工具",
+   "topic": "开源工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-03",
+   "score": 9.4,
+   "rel": 9,
+   "firstSeen": "2026-12-03"
+  },
   {
    "url": "https://www.v2ex.com/t/1261423#reply0",
    "title": "[开源] 做了个只读 MCP，给 AI 产品调研带上收入出处",
@@ -72,6 +100,20 @@
    "firstSeen": "2026-12-01"
   },
   {
+   "url": "https://github.com/ObservedObserver/QED",
+   "title": "QED：将 Claude Code 转化为数学研究员的工具链",
+   "titleEn": "Show HN: QED – turn Claude Code into a math researcher with a formal toolchain",
+   "summary": "QED 工具链使编码 Agent 能搜索反例并生成 Lean 4 形式化证明，包含六门审计检查和 Mathlib 缓存，支持对证明结果进行可重跑的验证。",
+   "type": "CLI 工具",
+   "topic": "AI 应用",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-03",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-03"
+  },
+  {
    "url": "https://www.v2ex.com/t/1261417#reply0",
    "title": "做了一个纯浏览器本地运行的 llms.txt 校验器 + AI 爬虫 robots.txt 生成器",
    "titleEn": "",
@@ -126,6 +168,34 @@
    "score": 8.7,
    "rel": 9,
    "firstSeen": "2026-11-30"
+  },
+  {
+   "url": "https://tierwyn.dev/",
+   "title": "Tierwyn：编码 Agent 的元编排中心",
+   "titleEn": "Show HN: Tierwyn – A meta-harness for your coding agents",
+   "summary": "Tierwyn 是一个 Web 端元框架，支持统一调度 15 种不同编码 Agent（如 Claude Code、Codex），具备子 Agent 委派、远程主机控制、沙箱隔离及语音 I/O 功能。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-03",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-03"
+  },
+  {
+   "url": "https://github.com/ashwinsreedhar28/dissident",
+   "title": "Dissident：可复现的 bf16 拒绝消融与验证工具",
+   "titleEn": "Show HN: Dissident – Reproducible bf16 refusal abliteration and verification",
+   "summary": "开源项目 Dissident 提供可复现的 bf16 模型拒绝行为消融（abliteration）及验证流程，支持 Hugging Face 检查点集成，旨在标准化安全移除过程。",
+   "type": "CLI 工具",
+   "topic": "模型安全",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-03",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-03"
   },
   {
    "url": "https://www.v2ex.com/t/1259844#reply0",
@@ -238,6 +308,20 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-11-30"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1261739#reply16",
+   "title": "[送码] CityMaker 2048 - 把 2048 的数字换成建筑：从胡同小屋一路合到中国尊（送 20 个兑换码）",
+   "titleEn": "",
+   "summary": "基于 2048 规则的 CityMaker 上架 App Store，用 48 座城市的建筑地标替代数字，通过 Jaade 多智能体编排工具辅助开发，网页版免费支持 12 座城市。",
+   "type": "移动 App",
+   "topic": "Agent 应用",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-03",
+   "score": 7.2,
+   "rel": 8,
+   "firstSeen": "2026-12-03"
   },
   {
    "url": "https://www.v2ex.com/t/1260116#reply0",
@@ -1878,20 +1962,6 @@
    "firstSeen": "2026-11-04"
   },
   {
-   "url": "https://HackerRepos.fyi/",
-   "title": "HackerRepos：追踪 HN 提及仓库的可视化趋势工具",
-   "titleEn": "Show HN: HackerRepos – HackerTube for repos mentioned on HN",
-   "summary": "作者受 HackerBooks 启发开发 HackerRepos，索引 5.7 万个仓库及 66.7 万次 HN 提及。提供全榜、推荐及趋势板块，仿 Finviz 用色彩网格展示当前热议仓库的情感倾向（如利好或批判），点击可查看具体讨论摘要。",
-   "type": "Web 应用",
-   "topic": "开发者工具",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-06",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-11-06"
-  },
-  {
    "url": "https://www.v2ex.com/t/1252038#reply2",
    "title": "开源了一个 MCP 治理网关： Jev 判 0.94、d3 判 0.70，两个判官说不同的话时怎么办",
    "titleEn": "",
@@ -2002,48 +2072,6 @@
    "score": 7.7,
    "rel": 8,
    "firstSeen": "2026-11-03"
-  },
-  {
-   "url": "https://getchronosphere.com/",
-   "title": "Chronosphere：理解大型PR的逻辑重建工具",
-   "titleEn": "Show HN: Chronosphere, a tool for understanding large PRs",
-   "summary": "工具将大型Pull Request重建为逻辑步骤，重现开发者思维过程。集成GitHub和OpenRouter，也可通过Skill集成在代理中使用，不上传代码至中心服务器。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-05",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1254570#reply0",
-   "title": "为了更舒服的用 PA 搞了点小玩意",
-   "titleEn": "",
-   "summary": "开发者推出两个开源工具优化 Prompt Assembly 体验：secure-input 实现 AI 安全获取/发送 Token；另一工具为 PA 增加 Webhook，支持通过 MCP Events 触发自动化流程。",
-   "type": "Agent 工作流",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-05",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-11-05"
-  },
-  {
-   "url": "https://getcinnamon.ai/",
-   "title": "Cinnamon：面向家庭与私密场景的AI代理",
-   "titleEn": "Show HN: Cinnamon – safer AI agent for household, private and shared context",
-   "summary": "一款面向家庭、私密及共享场景的AI代理，计划、预订、提醒并监控任务。支持多达五人协作，操作前始终征求许可。团队曾任职于Facebook、Instagram和Amazon，提供25次免费试用。",
-   "type": "移动 App",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-05",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-11-05"
   },
   {
    "url": "https://www.reddit.com/r/SideProject/comments/1xkmvdn/i_built_a_claude_code_workflow_for_people_who/",
@@ -2452,20 +2480,6 @@
    "firstSeen": "2026-10-19"
   },
   {
-   "url": "https://erdosproblems.ai/problems/420",
-   "title": "扩展 PrimeGapsLib 证明 Erdős 问题 #420 部分",
-   "titleEn": "Show HN: Extending Axiom's PrimeGapsLib to prove parts 2 and 3 of Erdős #420",
-   "summary": "开发者扩展了 Axiom 的 PrimeGapsLib 库，试图证明 Erdős 问题 #420 的第 2 和第 3 部分。该项目结合形式化验证与数论，利用现有的素数间隙库进行数学探索。",
-   "type": "CLI 工具",
-   "topic": "论文方法",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-28",
-   "score": 7.2,
-   "rel": 8,
-   "firstSeen": "2026-10-28"
-  },
-  {
    "url": "https://github.com/Arthur031221/Token-Beggar",
    "title": "Token Beggar：自动路由子任务至低成本模型的编排工具",
    "titleEn": "Show HN: Token Beggar, route coding agent subtasks to cheaper models",
@@ -2618,20 +2632,6 @@
    "score": 8.5,
    "rel": 9,
    "firstSeen": "2026-10-20"
-  },
-  {
-   "url": "https://github.com/vid-t/whatsapp-bridge",
-   "title": "WhatsApp Bridge：VPS 自托管的 WhatsApp 数据桥接",
-   "titleEn": "Show HN: WhatsApp Bridge for those with their own VPS",
-   "summary": "开源项目 WhatsApp Bridge 基于 whats-meow 构建，允许用户在 VPS 上保存并访问原始 WhatsApp 数据。支持通过 MCP 协议让 AI 助手（如 Claude）以只读方式查询聊天历史，数据存储加密且仅限用户选定的聊天。",
-   "type": "其他",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-25",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-10-25"
   },
   {
    "url": "https://www.reddit.com/r/SideProject/comments/1xb6vce/open_source_penx_12_security_scanners_local_ai/",
