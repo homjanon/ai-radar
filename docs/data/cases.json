@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03 08:10",
+ "updated": "2026-12-04 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -56,6 +56,34 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-02"
+  },
+  {
+   "url": "https://github.com/theblixguy/warm-worktrees",
+   "title": "Warm：利用 Git Worktrees 共享构建缓存以减少磁盘占用",
+   "titleEn": "Show HN: I cut build time and disk use for coding agents in Git worktrees",
+   "summary": "Warm 是一款 macOS/Linux 通用工具，利用文件系统块克隆技术让 Git worktrees 共享构建缓存，作者实测将 5 分钟构建缩短至 1 分钟，并降低 50% 以上磁盘占用，适用于并行编码 Agent 工作流。",
+   "type": "CLI 工具",
+   "topic": "工程实践",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-04",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
+   "title": "Spaces 应用：dlouapre/looped-transformers",
+   "titleEn": "",
+   "summary": "开发者在 Spaces 上线 looped-transformers 应用，采用 Docker 技术栈部署。该应用探索了循环 Transformer 架构，获得 154 个点赞。",
+   "type": "模型与推理",
+   "topic": "论文方法",
+   "block": "HF Spaces",
+   "src": "apps",
+   "lastSeen": "2026-12-04",
+   "score": 8.0,
+   "rel": 10,
+   "firstSeen": "2026-12-04"
   },
   {
    "url": "https://www.v2ex.com/t/1260780#reply0",
@@ -226,6 +254,20 @@
    "firstSeen": "2026-11-30"
   },
   {
+   "url": "https://www.v2ex.com/t/1261939#reply0",
+   "title": "蹭了一下 Spotify Wrapped 的热点，做了个寻找音乐双胞胎的网站 AudioTwin",
+   "titleEn": "",
+   "summary": "利用 Codex 快速开发的音乐匹配网站 AudioTwin 上线，支持截图 OCR 本地识别与音乐品味相似度测试。技术栈涵盖 Cloudflare Workers，未调用付费 API。",
+   "type": "Web 应用",
+   "topic": "AI 开发",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-04",
+   "score": 7.4,
+   "rel": 8,
+   "firstSeen": "2026-12-04"
+  },
+  {
    "url": "https://www.v2ex.com/t/1260446#reply0",
    "title": "Casdoor 这一个月：Keycloak、Auth0、Okta 能迁了，AI Agent 也能通过 MCP 来管",
    "titleEn": "",
@@ -254,6 +296,34 @@
    "firstSeen": "2026-11-29"
   },
   {
+   "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
+   "title": "Spaces 应用：baidu/Unlimited-SVG",
+   "titleEn": "",
+   "summary": "百度官方在 Spaces 发布 Unlimited-SVG 演示应用，基于 Gradio 构建。该应用展示了 AI 生成无限复杂度的 SVG 矢量图能力，获得 96 个点赞。",
+   "type": "模型与推理",
+   "topic": "内容生成",
+   "block": "HF Spaces",
+   "src": "apps",
+   "lastSeen": "2026-12-04",
+   "score": 7.3,
+   "rel": 9,
+   "firstSeen": "2026-12-04"
+  },
+  {
+   "url": "https://huggingface.co/spaces/google/cellgemma",
+   "title": "Spaces 应用：google/cellgemma",
+   "titleEn": "",
+   "summary": "Google 在 Spaces 上线 cellgemma 模型演示，使用 Gradio 交互。该模型基于 Gemma 微调，专为单细胞转录组数据分析设计，获得 100 个点赞。",
+   "type": "数据分析",
+   "topic": "垂直应用",
+   "block": "HF Spaces",
+   "src": "apps",
+   "lastSeen": "2026-12-04",
+   "score": 7.3,
+   "rel": 9,
+   "firstSeen": "2026-12-04"
+  },
+  {
    "url": "https://dial.rootatlas.dev/",
    "title": "Dial：支持本地模型与检查点回退的编码 Agent",
    "titleEn": "Show HN: Dial AI Coding Agent",
@@ -266,6 +336,20 @@
    "score": 7.7,
    "rel": 8,
    "firstSeen": "2026-12-02"
+  },
+  {
+   "url": "https://github.com/gkasinath2020/dney-guard-chrome",
+   "title": "DNey Guard：拦截敏感数据流向 ChatGPT 与 Claude 的浏览器插件",
+   "titleEn": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
+   "summary": "开发者基于家庭隐私需求构建了 DNey Guard 平台及 Chrome 插件，内置 GDPR 和 COPPA 合规守卫，用于在用户向 LLM 输入信息前拦截 PII 数据泄露，开发者称其通过自我对抗测试不断加固。",
+   "type": "浏览器插件",
+   "topic": "隐私安全",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-04",
+   "score": 7.2,
+   "rel": 7,
+   "firstSeen": "2026-12-04"
   },
   {
    "url": "https://vending-bench-game.flo.st",
@@ -308,20 +392,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-11-30"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1261739#reply16",
-   "title": "[送码] CityMaker 2048 - 把 2048 的数字换成建筑：从胡同小屋一路合到中国尊（送 20 个兑换码）",
-   "titleEn": "",
-   "summary": "基于 2048 规则的 CityMaker 上架 App Store，用 48 座城市的建筑地标替代数字，通过 Jaade 多智能体编排工具辅助开发，网页版免费支持 12 座城市。",
-   "type": "移动 App",
-   "topic": "Agent 应用",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-03",
-   "score": 7.2,
-   "rel": 8,
-   "firstSeen": "2026-12-03"
   },
   {
    "url": "https://www.v2ex.com/t/1260116#reply0",
@@ -420,20 +490,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-11-28"
-  },
-  {
-   "url": "https://github.com/brianlee0113/hire-your-mck",
-   "title": "Hire Your McK：麦肯锡前顾问开发的 AI 咨询演示文稿生成工具",
-   "titleEn": "Show HN: Hire Your McK – I left McKinsey and built an AI version of myself",
-   "summary": "该 Claude Skill 将研究简报转化为麦肯锡风格 PPT，支持故事线构建、可编辑图表及来源追踪，生成演示文稿的同时附带 Excel 工作表记录每页数据源。",
-   "type": "Agent 工作流",
-   "topic": "Agent 工作流",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-12-01",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-12-01"
   },
   {
    "url": "https://www.v2ex.com/t/1258680#reply1",
@@ -912,34 +968,6 @@
    "firstSeen": "2026-11-18"
   },
   {
-   "url": "https://starbright.quickthoughts.ca/",
-   "title": "15MB 浏览器端语音转录模型 Starbright",
-   "titleEn": "Show HN: 15MB transcription model that runs in the browser/device",
-   "summary": "Starbright 是一个 15MB 大小的语音转录模型，专为在浏览器或设备端直接运行设计。该模型旨在解决网站集成转录功能时的隐私和加载速度问题，实现本地化 AI 语音处理，目前仅有少量社区反馈。",
-   "type": "模型与推理",
-   "topic": "模型与推理",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-20",
-   "score": 7.2,
-   "rel": 8,
-   "firstSeen": "2026-11-20"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1258374#reply1",
-   "title": "给大家分享一下 Tarobird 的 Codex、Claude Code 、DSH 、AGY、KIMI 互相调度功能",
-   "titleEn": "",
-   "summary": "开源 IM 工具 Tarobird 展示多模型协作功能，支持 Codex、Claude Code 等模型互相调度。示例中通过指令让模型间进行多轮讨论并整合结果，解决单一模型思考局限，提升复杂任务处理质量，代码已开源。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-20",
-   "score": 7.2,
-   "rel": 8,
-   "firstSeen": "2026-11-20"
-  },
-  {
    "url": "https://www.v2ex.com/t/1256587#reply0",
    "title": "一次 AI Agent 全程介入光学工程的尝试。我们希望 AI Agent 可以在光学工程师提出需求后，尽可能完整、独立的完成后续工作。因此我们制作了 os-optics 和 os-optics-kit，开放在 GitHub 和 PyPi。",
    "titleEn": "",
@@ -1248,20 +1276,6 @@
    "firstSeen": "2026-11-10"
   },
   {
-   "url": "https://www.v2ex.com/t/1257094#reply0",
-   "title": "给 dsh 写了个工作区插件，文件、搜索、git 都在对话里",
-   "titleEn": "",
-   "summary": "开发者为 dsh 客户端编写了 workspace-ide 插件，集成文件树、全文搜索和 Git 功能，支持 30+ 语言语法高亮，通过 GitHub Actions 发布，MIT 协议开源。",
-   "type": "浏览器插件",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-15",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-11-15"
-  },
-  {
    "url": "https://github.com/TensorRails/warmctl",
    "title": "Warmctl：vLLM推理快速冷启动工具",
    "titleEn": "Show HN: Warmctl – Fast cold starts for vLLM inference",
@@ -1330,20 +1344,6 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-11-09"
-  },
-  {
-   "url": "https://github.com/clumsy-ug/agentview-chat",
-   "title": "Agentview Chat：为 Claude Code 后台会话提供聊天 UI",
-   "titleEn": "Show HN: Agentview Chat – a chat UI for Claude Code background sessions",
-   "summary": "Agentview Chat 是 Windows 下的免费 MIT 开源应用，为 Claude Code 后台会话提供聊天界面，支持格式化阅读代码与表格，并允许通过点击选项或输入框进行回复。",
-   "type": "桌面工具",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-13",
-   "score": 7.2,
-   "rel": 8,
-   "firstSeen": "2026-11-13"
   },
   {
    "url": "https://www.v2ex.com/t/1255223#reply0",
