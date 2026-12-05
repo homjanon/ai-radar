@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04 08:10",
+ "updated": "2026-12-05 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -30,6 +30,20 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "url": "https://www.v2ex.com/t/1262315#reply0",
+   "title": "大佬你是怎么管理多个 AI 的？我撸了个开源 Chrome/Edge 插件“过目”",
+   "titleEn": "",
+   "summary": "开源浏览器插件“过目”实现跨平台 AI 对话统一管理，适配 ChatGPT、Claude 等 12 款工具，支持自动归档、一键收藏、侧边栏辅助总结及截图分析，解决多 Agent 历史数据割裂问题。",
+   "type": "浏览器插件",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-05",
+   "score": 9.2,
+   "rel": 8,
+   "firstSeen": "2026-12-05"
+  },
+  {
    "url": "https://www.v2ex.com/t/1261728#reply0",
    "title": "[开源] cospan: 让 Codex、Claude Code 与 AGY 互相协作",
    "titleEn": "",
@@ -58,6 +72,62 @@
    "firstSeen": "2026-12-02"
   },
   {
+   "url": "https://www.v2ex.com/t/1262292#reply1",
+   "title": "搭了个自己每天看的情报站，顺便分享下怎么治 AI 抓新闻偷懒",
+   "titleEn": "",
+   "summary": "静态情报站 wished.cn 部署于 Cloudflare，整合 624 个独立信源，利用 GitHub Actions 每 4 小时增量轮询。提供公开信源库和免密只读 MCP 服务，强制内容末尾挂载原始外链及三档可信度标记。",
+   "type": "Web 应用",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-05",
+   "score": 8.6,
+   "rel": 8,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://github.com/arsentev-ai/arsguard",
+   "title": "ArsGuard 提示注入检测器",
+   "titleEn": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
+   "summary": "开源的 AI Agent 提示注入检测工具，旨在识别和防御针对大语言模型的恶意提示注入攻击，提升智能体系统的安全防护能力。",
+   "type": "模型与推理",
+   "topic": "AI 安全",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-05",
+   "score": 8.4,
+   "rel": 8,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1262300#reply0",
+   "title": "做了个生成「脆皮捏捏」ASMR 视频的 WorkBuddy Skill，售价 1 元，附 10 秒演示",
+   "titleEn": "",
+   "summary": "在 WorkBuddy 平台发布的付费 Skill，售价 1 元，用于生成“脆皮捏捏”ASMR 风格视频。支持通过提示词调整材质（如薄脆糖壳、奶油泥）和动作细节，实现特定感官体验的视频生成。",
+   "type": "Agent 工作流",
+   "topic": "内容生成",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-05",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1262311#reply1",
+   "title": "做了个在线人声分离工具，一首歌大概一分钟出人声和伴奏，求拍砖",
+   "titleEn": "",
+   "summary": "在线人声分离工具 duostem.app，支持 MP3/WAV 等格式，服务器端处理，一首歌约 1 分钟出结果。免费额度每日 5 分钟，已知缺陷是混响重和和声厚的歌曲人声轨存在残影问题。",
+   "type": "Web 应用",
+   "topic": "内容生成",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-05",
+   "score": 7.8,
+   "rel": 7,
+   "firstSeen": "2026-12-05"
+  },
+  {
    "url": "https://github.com/theblixguy/warm-worktrees",
    "title": "Warm：利用 Git Worktrees 共享构建缓存以减少磁盘占用",
    "titleEn": "Show HN: I cut build time and disk use for coding agents in Git worktrees",
@@ -69,20 +139,6 @@
    "lastSeen": "2026-12-04",
    "score": 8.0,
    "rel": 8,
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "url": "https://huggingface.co/spaces/dlouapre/looped-transformers",
-   "title": "Spaces 应用：dlouapre/looped-transformers",
-   "titleEn": "",
-   "summary": "开发者在 Spaces 上线 looped-transformers 应用，采用 Docker 技术栈部署。该应用探索了循环 Transformer 架构，获得 154 个点赞。",
-   "type": "模型与推理",
-   "topic": "论文方法",
-   "block": "HF Spaces",
-   "src": "apps",
-   "lastSeen": "2026-12-04",
-   "score": 8.0,
-   "rel": 10,
    "firstSeen": "2026-12-04"
   },
   {
@@ -170,6 +226,20 @@
    "firstSeen": "2026-12-02"
   },
   {
+   "url": "https://pallakatos.github.io/neurogit-gfn/demo/",
+   "title": "NeuroGit-GFN：像 Git 一样追踪 LLM 知识与行为编辑",
+   "titleEn": "Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior, tracked like Git",
+   "summary": "该工具允许像 Git 一样追踪 LLM 知识和行为的变更，提供演示环境，旨在解决大模型微调或知识更新过程中的版本管理和回溯问题。",
+   "type": "效率工具",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-05",
+   "score": 7.4,
+   "rel": 8,
+   "firstSeen": "2026-12-05"
+  },
+  {
    "url": "https://www.v2ex.com/t/1260543#reply0",
    "title": "[开源] 受 Hermes 启发，做了个会记经验的 AI 浏览器插件",
    "titleEn": "",
@@ -196,6 +266,20 @@
    "score": 8.7,
    "rel": 9,
    "firstSeen": "2026-11-30"
+  },
+  {
+   "url": "https://github.com/Mimosa-Grove/qocq",
+   "title": "Qocq 形式化验证转换工具",
+   "titleEn": "Show HN: Qocq – turn a Quint specification into kernel checked Rocq proofs",
+   "summary": "该工具能够将 Quint 规范自动转换为内核检查的 Rocq 证明，实现了不同形式化验证语言间的互操作，降低了数学证明工程的门槛。",
+   "type": "CLI 工具",
+   "topic": "工程实践",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-05",
+   "score": 7.3,
+   "rel": 7,
+   "firstSeen": "2026-12-05"
   },
   {
    "url": "https://tierwyn.dev/",
@@ -296,34 +380,6 @@
    "firstSeen": "2026-11-29"
   },
   {
-   "url": "https://huggingface.co/spaces/baidu/Unlimited-SVG",
-   "title": "Spaces 应用：baidu/Unlimited-SVG",
-   "titleEn": "",
-   "summary": "百度官方在 Spaces 发布 Unlimited-SVG 演示应用，基于 Gradio 构建。该应用展示了 AI 生成无限复杂度的 SVG 矢量图能力，获得 96 个点赞。",
-   "type": "模型与推理",
-   "topic": "内容生成",
-   "block": "HF Spaces",
-   "src": "apps",
-   "lastSeen": "2026-12-04",
-   "score": 7.3,
-   "rel": 9,
-   "firstSeen": "2026-12-04"
-  },
-  {
-   "url": "https://huggingface.co/spaces/google/cellgemma",
-   "title": "Spaces 应用：google/cellgemma",
-   "titleEn": "",
-   "summary": "Google 在 Spaces 上线 cellgemma 模型演示，使用 Gradio 交互。该模型基于 Gemma 微调，专为单细胞转录组数据分析设计，获得 100 个点赞。",
-   "type": "数据分析",
-   "topic": "垂直应用",
-   "block": "HF Spaces",
-   "src": "apps",
-   "lastSeen": "2026-12-04",
-   "score": 7.3,
-   "rel": 9,
-   "firstSeen": "2026-12-04"
-  },
-  {
    "url": "https://dial.rootatlas.dev/",
    "title": "Dial：支持本地模型与检查点回退的编码 Agent",
    "titleEn": "Show HN: Dial AI Coding Agent",
@@ -336,20 +392,6 @@
    "score": 7.7,
    "rel": 8,
    "firstSeen": "2026-12-02"
-  },
-  {
-   "url": "https://github.com/gkasinath2020/dney-guard-chrome",
-   "title": "DNey Guard：拦截敏感数据流向 ChatGPT 与 Claude 的浏览器插件",
-   "titleEn": "Show HN: DNey Guard – Catch sensitive data before it goes to ChatGPT or Claude",
-   "summary": "开发者基于家庭隐私需求构建了 DNey Guard 平台及 Chrome 插件，内置 GDPR 和 COPPA 合规守卫，用于在用户向 LLM 输入信息前拦截 PII 数据泄露，开发者称其通过自我对抗测试不断加固。",
-   "type": "浏览器插件",
-   "topic": "隐私安全",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-12-04",
-   "score": 7.2,
-   "rel": 7,
-   "firstSeen": "2026-12-04"
   },
   {
    "url": "https://vending-bench-game.flo.st",
@@ -4131,20 +4173,6 @@
    "rel": 8
   },
   {
-   "url": "https://github.com/linuztx/alter-zero",
-   "title": "Alter Zero：面向终端的高效编码与安全 Agent",
-   "titleEn": "Show HN: Alter Zero – RAM-efficient agent for coding, security and automation",
-   "summary": "开发者发布 Alter Zero，一款内存优化型终端 Agent。它支持代码读写、构建、调试及网络安全研究，旨在通过轻量级架构提升自动化效率。",
-   "type": "CLI 工具",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-09-30",
-   "score": 7.3,
-   "rel": 8,
-   "firstSeen": "2026-09-30"
-  },
-  {
    "url": "https://jevstiller.pages.dev/posts/the-guarantee/",
    "title": "Jevstiller：带分歧界限的本地模型蒸馏方案",
    "titleEn": "Show HN: Jevstiller – Distill Jev into a local model, with a disagreement bound",
@@ -4184,34 +4212,6 @@
    "lastSeen": "2026-09-29",
    "score": 7.4,
    "rel": 8,
-   "firstSeen": "2026-09-29"
-  },
-  {
-   "url": "https://sspai.com/post/114749",
-   "title": "基于 Termux 的 Android 手机开发服务器实操",
-   "titleEn": "",
-   "summary": "文章记录在小米 15 Ultra 上不 root 配置 Termux 运行 Hermes 等终端 AI Agent 的方法。通过后台保活与内网穿透，将手机变为随身服务器，解决系统杀后台及命令行工具兼容性问题，支持 SSH 连接测试。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "少数派",
-   "lastSeen": "2026-09-29",
-   "firstSeen": "2026-09-29",
-   "src": "apps",
-   "score": 7.3,
-   "rel": 7
-  },
-  {
-   "url": "https://github.com/ivankovic/codediff",
-   "title": "CodeDiff：支持语法感知的极速代码差异工具",
-   "titleEn": "Show HN: CodeDiff – Fast (<100ms), robust (99.95%) syntax-aware code diff",
-   "summary": "Rust 编写的 CodeDiff 工具，针对 AI 生成代码审查痛点，利用 TreeSitter 解析 24 种语言，实现小于 100ms 且准确率 99.95% 的语法感知差异对比。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-09-29",
-   "score": 7.3,
-   "rel": 7,
    "firstSeen": "2026-09-29"
   }
  ]
