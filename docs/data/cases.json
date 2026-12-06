@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05 08:10",
+ "updated": "2026-12-06 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -15,6 +15,20 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://d20bench.com",
+   "title": "D20 Bench：基于代码评估的 LLM 跑团主持人基准测试",
+   "titleEn": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
+   "summary": "D20 Bench 使用 D20 Adventures 引擎测试 LLM 作为 5E 游戏主持人的表现，涵盖叙事、战斗及规则判断，采用代码自动评分而非 LLM 互评，对比了 Claude 和 GPT 系列模型。",
+   "type": "数据分析",
+   "topic": "模型评测",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-06",
+   "score": 9.7,
+   "rel": 9,
+   "firstSeen": "2026-12-06"
+  },
   {
    "url": "https://www.v2ex.com/t/1261717#reply1",
    "title": "[开源] NearSide：或许首个纯手机本地闭环的 Personal Agent（iOS / Android）",
@@ -42,6 +56,20 @@
    "score": 9.2,
    "rel": 8,
    "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1262469#reply0",
+   "title": "让小米 AI 眼镜接上任意大模型",
+   "titleEn": "",
+   "summary": "开发者利用 SDK 将小米 AI 眼镜音频拍照链路路由至云端 Agent，实现全双工语音交互。架构解耦前台聊天与后台任务，支持硬件无关协议复用，并针对腾讯 Joi 基准补齐中断续播等短板。",
+   "type": "Agent 工作流",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-06",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2026-12-06"
   },
   {
    "url": "https://www.v2ex.com/t/1261728#reply0",
@@ -86,6 +114,20 @@
    "firstSeen": "2026-12-05"
   },
   {
+   "url": "https://www.v2ex.com/t/1262430#reply2",
+   "title": "不擅长前后端，用 Claude Code 两个月做了三个站：找好书、找好片、学思维模型",
+   "titleEn": "",
+   "summary": "利用 Claude Code 两个月构建 3 个网站，累计提交 2578 次，代码约 32 万行。万书挑一收录 524 万本书并识别刷分，万影挑一覆盖 42 万部影片，思维模型树提供 300 多个可查模型。",
+   "type": "Web 应用",
+   "topic": "应用案例",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-06",
+   "score": 8.2,
+   "rel": 8,
+   "firstSeen": "2026-12-06"
+  },
+  {
    "url": "https://github.com/arsentev-ai/arsguard",
    "title": "ArsGuard 提示注入检测器",
    "titleEn": "Show HN: ArsGuard – open-source prompt-injection detector for AI agents",
@@ -112,6 +154,20 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://github.com/EdwardLiuyc/kapelle",
+   "title": "Kapelle：终端内的多 Agent 聊天室工具",
+   "titleEn": "Show HN: Kapelle – Terminal chat room for your agents",
+   "summary": "Kapelle 是一个 CLI 工具，允许用户在单一终端中与多个 AI Agent 交互，支持 Agent 间通信、代码审查及仅在关键决策时通知用户，兼容多种 Agent 框架。",
+   "type": "CLI 工具",
+   "topic": "Agent 工具",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-06",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-06"
   },
   {
    "url": "https://www.v2ex.com/t/1262311#reply1",
@@ -3222,20 +3278,6 @@
    "firstSeen": "2026-10-15"
   },
   {
-   "url": "https://www.v2ex.com/t/1248845#reply0",
-   "title": "做了个 Smalltown Boy AI 小玩具：让相册里的两个人，穿越到 80 年代一起跳舞",
-   "titleEn": "",
-   "summary": "Smalltown Boy AI支持上传两张照片生成80年代双人舞蹈视频，流程为Photo to Video。用户仅需选择左右角色与分辨率，无需提示词或剪辑，基于固定模板生成约14秒视频，支持在线预览与下载。",
-   "type": "Web 应用",
-   "topic": "内容生成",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-15",
-   "score": 7.3,
-   "rel": 8,
-   "firstSeen": "2026-10-15"
-  },
-  {
    "url": "https://pulseos.finance",
    "title": "Pulse Local：本地运行的Mac预算应用",
    "titleEn": "Show HN: Pulse Local, a Mac budgeting app whose AI models run on your machine",
@@ -3768,20 +3810,6 @@
    "firstSeen": "2026-09-30"
   },
   {
-   "url": "https://www.v2ex.com/t/1246434#reply5",
-   "title": "测了 1000 个中文大站的 llms.txt，只有 30 个放了真正的文件",
-   "titleEn": "",
-   "summary": "实测 1000 个中文大站，仅 3% 有效部署 llms.txt，164 个返回网页壳，412 个 404，B 站、魔搭等 9 个站点满分达标。",
-   "type": "数据分析",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-05",
-   "score": 7.3,
-   "rel": 7,
-   "firstSeen": "2026-10-05"
-  },
-  {
    "url": "https://www.v2ex.com/t/1246327#reply0",
    "title": "给 Touch Bar 做了个新用途：直接看 Codex / Claude Code 是在工作，还是已经做完",
    "titleEn": "",
@@ -3934,34 +3962,6 @@
    "score": 8.1,
    "rel": 9,
    "firstSeen": "2026-09-30"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1246147#reply0",
-   "title": "让 AI 全流程开发的加密货币网格交易系统，已在 Backpack 实盘运行 3 天",
-   "titleEn": "",
-   "summary": "基于 AI 开发的加密货币网格交易自治层已在 Backpack 实盘运行，解决原生机器人缺乏风控的问题。系统每 15 分钟巡检，根据震荡适配度评分选币，并执行止盈 +10%、止损 -6% 等自动轮换策略，实现了组合级风险管理。",
-   "type": "Agent 工作流",
-   "topic": "Agent 工作流",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-03",
-   "score": 7.3,
-   "rel": 7,
-   "firstSeen": "2026-10-03"
-  },
-  {
-   "url": "https://github.com/danthegoodman1/s3-accelerator",
-   "title": "S3-Accelerator 高性能缓存中间件",
-   "titleEn": "Show HN: S3-Accelerator",
-   "summary": "发布 S3-Accelerator，一种 S3 兼容的 NVMe 缓存系统，命中延迟低于 1 毫秒。其采用 Rendezvous 哈希算法优化集群扩缩容时的节点重映射问题，并引入热对象复制机制以提升数据读取效率与稳定性。",
-   "type": "其他",
-   "topic": "基础设施",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-03",
-   "score": 7.3,
-   "rel": 6,
-   "firstSeen": "2026-10-03"
   },
   {
    "url": "https://www.v2ex.com/t/1245662#reply0",
