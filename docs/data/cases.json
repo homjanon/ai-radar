@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-06 08:10",
+ "updated": "2026-12-07 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -44,6 +44,20 @@
    "firstSeen": "2026-12-03"
   },
   {
+   "url": "https://www.ntxm.org/products/techxcelerate/browser-mini/",
+   "title": "NTXM Browser：专为 Agent 设计的 Chromium 内核浏览器",
+   "titleEn": "Show HN: NTXM Browser – a browser an agent attaches to",
+   "summary": "基于 CEF 的桌面浏览器，允许 AI Agent 通过 HTTP API 附加连接。Agent 获取页面动作地图，通过 ID 执行操作并返回 JSON 数据，无需处理截图或 HTML 解析，支持 Windows/macOS。",
+   "type": "桌面工具",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-07",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2026-12-07"
+  },
+  {
    "url": "https://www.v2ex.com/t/1262315#reply0",
    "title": "大佬你是怎么管理多个 AI 的？我撸了个开源 Chrome/Edge 插件“过目”",
    "titleEn": "",
@@ -56,6 +70,20 @@
    "score": 9.2,
    "rel": 8,
    "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://derbaroser-eng.github.io/art50-marking/",
+   "title": "本地运行欧盟 AI 法案合规标记工具",
+   "titleEn": "Show HN: EU AI Act Article 50(2) marking checks, run locally in the browser",
+   "summary": "欧盟 AI 法案第 50(2) 条过渡期已结束。该工具在浏览器本地运行，提供 Python 脚本为 AI 生成内容添加机器可读标记，支持 JPEG/PNG 等格式，含审计清单，售价 29 欧元。",
+   "type": "效率工具",
+   "topic": "政策监管",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-07",
+   "score": 8.5,
+   "rel": 8,
+   "firstSeen": "2026-12-07"
   },
   {
    "url": "https://www.v2ex.com/t/1262469#reply0",
@@ -98,6 +126,20 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1262594#reply0",
+   "title": "给反重力弄了个零依赖本地记忆插件 Hakimem，改善开新对话都要做前戏的痛点💕",
+   "titleEn": "",
+   "summary": "开发者基于 Node.js 25 内置 SQLite 打造零依赖本地记忆插件 Hakimem，通过双库隔离、BM25 检索及生命周期 Hook 机制，解决 AI 对话上下文重复喂喂痛点。",
+   "type": "浏览器插件",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-07",
+   "score": 8.1,
+   "rel": 8,
+   "firstSeen": "2026-12-07"
   },
   {
    "url": "https://www.v2ex.com/t/1262292#reply1",
@@ -324,20 +366,6 @@
    "firstSeen": "2026-11-30"
   },
   {
-   "url": "https://github.com/Mimosa-Grove/qocq",
-   "title": "Qocq 形式化验证转换工具",
-   "titleEn": "Show HN: Qocq – turn a Quint specification into kernel checked Rocq proofs",
-   "summary": "该工具能够将 Quint 规范自动转换为内核检查的 Rocq 证明，实现了不同形式化验证语言间的互操作，降低了数学证明工程的门槛。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-12-05",
-   "score": 7.3,
-   "rel": 7,
-   "firstSeen": "2026-12-05"
-  },
-  {
    "url": "https://tierwyn.dev/",
    "title": "Tierwyn：编码 Agent 的元编排中心",
    "titleEn": "Show HN: Tierwyn – A meta-harness for your coding agents",
@@ -518,20 +546,6 @@
    "score": 8.4,
    "rel": 8,
    "firstSeen": "2026-11-28"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1261411#reply0",
-   "title": "做了一个给中文母语者用的韩语查词插件「韩镜 HanLens」：双击看汉字词，⌘⇧2 框选图片/字幕本地 OCR",
-   "titleEn": "",
-   "summary": "Chrome 插件 HanLens 专为中文母语韩语学习者设计，支持双击查汉字词、框选图片/字幕本地 Tesseract OCR 识别，并提供 AI 整句拆解及间隔复习功能。",
-   "type": "浏览器插件",
-   "topic": "浏览器插件",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-02",
-   "score": 7.3,
-   "rel": 6,
-   "firstSeen": "2026-12-02"
   },
   {
    "url": "https://trylanes.com",
@@ -3262,20 +3276,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-10-13"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1248849#reply0",
-   "title": "给爱车安排一次「毒液出场」：做了个 Venom Car AI，让黑色黏液把车组装出来",
-   "titleEn": "",
-   "summary": "Venom Car AI生成“共生体汽车变形”视频，用户上传车照与车标，AI生成15秒黑色黏液组装车辆的特效视频。支持参考视频引导动作，无需提示词或抠图，可下载无水印MP4，保留音效。",
-   "type": "Web 应用",
-   "topic": "内容生成",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-15",
-   "score": 7.3,
-   "rel": 8,
-   "firstSeen": "2026-10-15"
   },
   {
    "url": "https://pulseos.finance",
