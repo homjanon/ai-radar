@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07 08:10",
+ "updated": "2026-12-08 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -142,6 +142,20 @@
    "firstSeen": "2026-12-07"
   },
   {
+   "url": "https://www.v2ex.com/t/1262919#reply0",
+   "title": "从零写了个 iOS 86 五笔输入法「易五笔」，已上架 App Store",
+   "titleEn": "",
+   "summary": "开发者纯手写 Swift 五笔引擎替代 librime，实现无广告离线输入。支持自定义词库导入与智能拆字，采用二进制 mmap 优化内存占用，iOS 版 1.0 已上架并定价 1 美元。",
+   "type": "移动 App",
+   "topic": "移动 App",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-08",
+   "score": 7.8,
+   "rel": 7,
+   "firstSeen": "2026-12-08"
+  },
+  {
    "url": "https://www.v2ex.com/t/1262292#reply1",
    "title": "搭了个自己每天看的情报站，顺便分享下怎么治 AI 抓新闻偷懒",
    "titleEn": "",
@@ -182,6 +196,20 @@
    "score": 8.4,
    "rel": 8,
    "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://github.com/EveningStudy/verre",
+   "title": "Verre：轻量级 Rust 编写的 AI CLI 统一前端",
+   "titleEn": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
+   "summary": "Verre 是一个约 14MB 的 Rust 单二进制文件，提供统一 UI 操作 Claude Code、Codex 等 CLI 工具。它不注入额外提示词，避免干扰原有 Agent 框架，支持多平台。",
+   "type": "桌面工具",
+   "topic": "Agent 工具",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-08",
+   "score": 7.4,
+   "rel": 8,
+   "firstSeen": "2026-12-08"
   },
   {
    "url": "https://www.v2ex.com/t/1262300#reply0",
@@ -4183,34 +4211,6 @@
    "src": "apps",
    "lastSeen": "2026-09-29",
    "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-09-29"
-  },
-  {
-   "url": "https://www.reddit.com/r/SideProject/comments/1wt7cm4/im_building_a_civilengineering_cad_app_with_an_ai/",
-   "title": "Vectoria Civil：AI Agent 驱动的 CAD 设计",
-   "titleEn": "I'm building a civil-engineering CAD app with an AI agent — here's a roundabout request in action",
-   "summary": "土木工程 CAD 应用展示 AI Agent 根据自然语言指令自动完成道路交叉点标匹配及环形交叉口创建，实现工程设计的自动化操作。",
-   "type": "桌面工具",
-   "topic": "行业应用",
-   "block": "r/SideProject",
-   "lastSeen": "2026-09-29",
-   "firstSeen": "2026-09-29",
-   "src": "apps",
-   "score": 7.4,
-   "rel": 8
-  },
-  {
-   "url": "https://www.reddit.com/r/SideProject/comments/1wt83ek/lunavect_see_which_claude_code_or_codex_session/",
-   "title": "Lunavect：Mac 菜单栏 AI 会话监控",
-   "titleEn": "Lunavect - see which Claude Code or Codex session needs you, from the Mac menu bar",
-   "summary": "在 Mac 菜单栏统一监控 Claude Code 与 Codex 会话状态，快速识别并高亮需要用户授权的等待任务，解决多 Agent 并行管理难题。",
-   "type": "效率工具",
-   "topic": "Agent 框架",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-09-29",
-   "score": 7.4,
    "rel": 8,
    "firstSeen": "2026-09-29"
   }
