@@ -21,6 +21,7 @@
 import datetime
 import email.utils as eu
 import glob
+import gzip
 import io
 import json
 import os
@@ -29,6 +30,8 @@ import shutil
 import sys
 import tempfile
 import time
+import urllib.error
+import urllib.request
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
@@ -120,6 +123,8 @@ TEST_IDS = ["openai-news", "v2ex-create", "hn-show", "openrouter-stealth",
 #   既违背"离线守门"的定位，也会在对方接口抖动时假失败。
 # --------------------------------------------------------------------------- #
 AIHOT_STUB = {"mode": "ok", "etag": 'W/"smoke-aihot-1"'}
+# 真实现要在被打桩前抓住：下面有两条用例要直接验证 gzip 与 406 处理。
+_REAL_AIHOT_GET = F._aihot_get
 
 
 def _ah(i, zh, en, url, score, mins=40):
@@ -730,6 +735,69 @@ def main():
               f"三层里标题层剔掉 3（英文撞 2 + 中文撞 1，实得 {drop['title']}）", problems)
         check(kept and kept[0]["aihotScore"] == 67,
               "内部重复留下的是**分数更高**的那条（按 aihotScore 降序判）", problems)
+
+        # ★ 2026-11-29 起的真实故障回归：服务端强制压缩，不带 Accept-Encoding 直接 406。
+        #   连续 11 天线上 failed，但日志把它写成「网络异常 HTTPError」，没人看出真因。
+        #    ① 必须发 Accept-Encoding: gzip，且返回的 gzip body 要被解压
+        #    ② 406 的 detail 必须原样带出，不能再混成"网络异常"
+        _real_urlopen = urllib.request.urlopen
+        _stubbed_get = F._aihot_get
+        F._aihot_get = _REAL_AIHOT_GET        # 先摘掉桩，测真实现
+        try:
+            seen = {}
+
+            class _GzResp:
+                status = 200
+                headers = {"ETag": 'W/"gz-1"', "Content-Encoding": "gzip"}
+
+                def read(self):
+                    return gzip.compress(b'{"items":[{"id":"a"}],"page":{}}')
+
+                def __enter__(self):
+                    return self
+
+                def __exit__(self, *a):
+                    return False
+
+            def _fake_open(req, timeout=None):
+                seen["hdrs"] = dict(req.headers)
+                return _GzResp()
+
+            urllib.request.urlopen = _fake_open
+            st, body, etg = F._aihot_get("https://aihot.news/api/v1/items")
+            check(st == 200 and b'"id":"a"' in body,
+                  "gzip 响应被正确解压（body 是 JSON 原文）", problems)
+            check(any(k.lower() == "accept-encoding" and "gzip" in v
+                      for k, v in seen["hdrs"].items()),
+                  "请求带上了 Accept-Encoding: gzip（缺它服务端直接 406）", problems)
+
+            # 406 problems/compression-required
+            _prob = (b'{"type":"/problems/compression-required","title":"Compression required",'
+                     b'"status":406,"detail":"AIHOT \xe7\x9a\x84\xe6\x8e\xa5\xe5\x8f\xa3\xe5\x8f\xaa'
+                     b'\xe5\x8f\x91\xe5\x8e\x8b\xe7\xbc\xa9\xe5\x90\x8e\xe7\x9a\x84\xe5\x86\x85'
+                     b'\xe5\xae\xb9\xef\xbc\x9a\xe8\xaf\xb7\xe6\xb1\x82\xe5\xa4\xb4\xe5\x8a\xa0'
+                     b'\xe4\xb8\x8a Accept-Encoding: gzip"}')
+
+            def _fake_406(req, timeout=None):
+                raise urllib.error.HTTPError(req.full_url, 406, "Not Acceptable", {}, io.BytesIO(_prob))
+
+            urllib.request.urlopen = _fake_406
+            _tmpA = tempfile.mkdtemp(prefix="airadar-smokeA-")
+            try:
+                acfg2 = {"lane": "hot", "api": "https://aihot.news/api/v1/items",
+                         "params": {"mode": "selected"}, "etag_file": "data/aihot_etag.json"}
+                raw2, diag2, err2 = F.fetch_aihot(acfg2, _tmpA)
+                check(raw2 is None and err2 and err2.startswith("HTTP 406"),
+                      f"406 被识别成协议错误而不是网络异常（err={err2!r}）", problems)
+                check("Accept-Encoding" in (err2 or ""),
+                      "406 的 detail 原样带出（含修复提示 Accept-Encoding）", problems)
+                check("网络异常" not in (err2 or ""),
+                      "不再把 406 说成「网络异常」（这正是藏了 11 天的原因）", problems)
+            finally:
+                shutil.rmtree(_tmpA, ignore_errors=True)
+        finally:
+            urllib.request.urlopen = _real_urlopen
+            F._aihot_get = _stubbed_get
 
         # ★ 「同语言才可比」的回归：两条 Arena 的中文标题几乎一样、英文完全不同
         pair = [p for p in parsed if "Arena" in p["title"]]

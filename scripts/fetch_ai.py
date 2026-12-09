@@ -19,6 +19,7 @@ import argparse
 import datetime
 import email.utils as eu
 import glob
+import gzip
 import hashlib
 import html
 import json
@@ -1353,22 +1354,57 @@ def assign_levels(items, tcfg):
 _AIHOT_UA = "ai-radar/1.0 (+https://github.com/homjanon/ai-radar)"
 
 
+class _AihotHTTPError(Exception):
+    """AIHOT 返回非 2xx 时抛这个，把**状态码与 problem+json 的 detail** 带出来。
+
+    为什么不能直接抛 urllib 的 HTTPError：上层原来统一兜成
+    「网络异常 HTTPError」，把「406 压缩必需」这种**明确可修的协议错误**
+    说成"网络异常"，2026-11-29 起连续 11 天没人看出真正原因。
+    """
+
+    def __init__(self, code, detail=""):
+        self.code = code
+        self.detail = (detail or "").strip()
+        super().__init__(f"HTTP {code} {self.detail}"[:300])
+
+
 def _aihot_get(url, etag="", timeout=30):
-    """带 If-None-Match 的 GET。返回 (status, body_bytes, etag)。
+    """带 If-None-Match + gzip 的 GET。返回 (status, body_bytes, etag)。
 
     为什么不走 http_get()：它只返回 body，拿不到响应头，而 ETag 就在校验头里。
     304 时按 HTTP 语义没有响应体，urllib 会直接返回 304 而不抛异常。
+
+    ⚠️ **必须带 Accept-Encoding: gzip**（2026-11-29 起服务端强制）：
+    不带就直接 406 `{"type":"/problems/compression-required"}`，body 是
+    「AIHOT 的接口和 RSS 只发压缩后的内容：请求头加上 Accept-Encoding: gzip 或 br」。
+    实测：同一 URL 不加 → 406 / 441B；加 gzip → 200 + `Content-Encoding: gzip`。
+    urllib 不会自动解压，所以下面显式 gzip.decompress。只声明 gzip 不声明 br：
+    标准库没有 brotli，声明了却解不开反而更糟。
     """
     req = urllib.request.Request(url, headers={"User-Agent": _AIHOT_UA,
                                                "Accept": "application/json",
+                                               "Accept-Encoding": "gzip",
                                                "If-None-Match": etag})
     try:
         with urllib.request.urlopen(req, timeout=timeout) as r:
-            return r.status, r.read(), (r.headers.get("ETag") or "")
+            body = r.read()
+            if "gzip" in (r.headers.get("Content-Encoding") or "").lower():
+                body = gzip.decompress(body)
+            return r.status, body, (r.headers.get("ETag") or "")
     except urllib.error.HTTPError as e:
         if e.code == 304:
             return 304, b"", etag
-        raise
+        detail = ""
+        try:
+            raw = e.read().decode("utf-8", "replace")
+            try:
+                p = json.loads(raw)
+                detail = p.get("detail") or p.get("title") or raw
+            except Exception:
+                detail = raw
+        except Exception:
+            pass
+        raise _AihotHTTPError(e.code, detail)
 
 
 def _aihot_block(name):
@@ -1431,6 +1467,11 @@ def fetch_aihot(acfg, outdir):
         #    "外部接口挂了不影响主流程"是注释里的承诺，不写 try 就是空话。
         try:
             st, body, new_etag = _aihot_get(url, etag if pages == 0 else "")
+        except _AihotHTTPError as e:
+            # 协议层错误（4xx/5xx）要**原样带出状态码和 detail**，不要混进"网络异常"。
+            # 实测 2026-11-29 起的 406「compression-required」就是这么被藏了 11 天。
+            return None, diag + [f"HTTP{e.code}"], \
+                f"HTTP {e.code}" + (f"：{e.detail[:140]}" if e.detail else "")
         except Exception as e:
             detail = getattr(e, "reason", None) or getattr(e, "strerror", None) or str(e)
             return None, diag + [f"{type(e).__name__}:{str(detail)[:60]}"], \
@@ -1454,6 +1495,9 @@ def fetch_aihot(acfg, outdir):
                 pass
             try:
                 st, body, new_etag = _aihot_get(url, "")
+            except _AihotHTTPError as e:
+                return None, diag + [f"重拉HTTP{e.code}"], \
+                    f"重拉失败 HTTP {e.code}" + (f"：{e.detail[:140]}" if e.detail else "")
             except Exception as e:
                 return None, diag + [f"重拉{type(e).__name__}"], "重拉失败"
             diag.append("重拉HTTP%d" % st)
