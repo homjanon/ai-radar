@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09 08:10",
+ "updated": "2026-12-09 19:30",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -16,6 +16,20 @@
  ],
  "cases": [
   {
+   "url": "https://www.v2ex.com/t/1263411#reply0",
+   "title": "Claude Code 最慢的环节，是坐在电脑前的你（UULink 定时任务，第三帖）",
+   "titleEn": "",
+   "summary": "UULink 上线本地定时任务功能，允许 Agent 在用户电脑上按时间表自动执行营销、数据检查等任务，结果推送至手机，解决了 Agent 需人工启动的瓶颈。",
+   "type": "Agent 工作流",
+   "topic": "Agent 工程",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-09",
+   "score": 8.8,
+   "rel": 9,
+   "firstSeen": "2026-12-09"
+  },
+  {
    "url": "https://d20bench.com",
    "title": "D20 Bench：基于代码评估的 LLM 跑团主持人基准测试",
    "titleEn": "Show HN: D20 Bench – Code-Graded Benchmark for LLMs as 5E Game Masters",
@@ -28,6 +42,20 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-06"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1263395#reply0",
+   "title": "暴论，绝大多数的控制本机的 MCP 的开发者，写的 UI 就是丑，丑且难用（是的包括一些高 Star 项目）",
+   "titleEn": "",
+   "summary": "作者批评现有 MCP 控制工具 UI 简陋且配置复杂，发布 LocalMCP 项目，支持一键建连、多平台兼容及 Agent 交互，提供 npx CLI 安装，旨在降低使用门槛。",
+   "type": "桌面工具",
+   "topic": "MCP 工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-09",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2026-12-09"
   },
   {
    "url": "https://nocompiler.dev/",
@@ -56,6 +84,20 @@
    "score": 10.0,
    "rel": 9,
    "firstSeen": "2026-12-03"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1263418#reply0",
+   "title": "做了一个「游戏领航师」，让你平时已经在用的 AI 助理直接看懂 Steam 游戏陪你玩",
+   "titleEn": "",
+   "summary": "作者开发了 Game Navigator，适配 29 款 Steam 游戏，支持只读存档与画面理解，通过 Skill 接入主流 AI 工具，跨设备免折腾，提供 30 天免费试用。",
+   "type": "Web 应用",
+   "topic": "Agent 应用",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-09",
+   "score": 8.2,
+   "rel": 8,
+   "firstSeen": "2026-12-09"
   },
   {
    "url": "https://www.ntxm.org/products/techxcelerate/browser-mini/",
@@ -91,6 +133,20 @@
    "titleEn": "Show HN: Rex – a Kanban board and daemon for supervising coding agents",
    "summary": "Rex 是一个运行在 macOS/Linux/Windows 的终端看板工具，可同时监督 Claude Code、Codex、Cursor 等多个编码 Agent。它显示各任务状态（就绪/等待/工作/完成/失败），记录 Token 消耗，并允许一键介入或新建任务，支持关闭界面后台继续运行。",
    "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-09",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-09"
+  },
+  {
+   "url": "https://tetrarch.eu",
+   "title": "展示 HN：Tetrarch，展示分歧的四个竞争 AI 顾问团",
+   "titleEn": "Show HN: Tetrarch, a council of 4 rival AIs that shows where they disagree",
+   "summary": "Tetrarch 并行调用 Anthropic、OpenAI、Google 和 xAI 四家实验室的模型独立回答，再由用户指定的“主脑”生成裁决并展示分歧点。平台提供免费额度，目前 400 名客户以 29 美元/月订阅，流失率仅 3%。",
+   "type": "Web 应用",
    "topic": "Agent 框架",
    "block": "Show HN",
    "src": "apps",
@@ -196,6 +252,20 @@
    "score": 8.6,
    "rel": 8,
    "firstSeen": "2026-12-05"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1263403#reply1",
+   "title": "新写了个查域名和全网用户名的站点 dotslug.com，支持 API/MCP，方便给新项目起名字用",
+   "titleEn": "",
+   "summary": "开发者上线 dotslug.com，支持批量查询 30 个域名后缀及社媒占用情况，提供 API 和 MCP 接口供 Agent 调用，网页免费限速，高级功能按点数付费。",
+   "type": "Web 应用",
+   "topic": "MCP 服务",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-09",
+   "score": 7.5,
+   "rel": 7,
+   "firstSeen": "2026-12-09"
   },
   {
    "url": "https://www.v2ex.com/t/1262430#reply2",
@@ -2396,20 +2466,6 @@
    "firstSeen": "2026-10-31"
   },
   {
-   "url": "https://www.reddit.com/r/SideProject/comments/1xkn1sh/i_got_tired_of_30_open_tabs_killing_my_train_of/",
-   "title": "writenode：基于 MCP 连接的浏览器笔记与记忆网络",
-   "titleEn": "I got tired of 30+ open tabs killing my train of thought, so I built ⚪ writenode",
-   "summary": "浏览器扩展工具，将零散笔记转化为互连节点网络，保持与当前阅读内容的上下文关联。内置 MCP 连接器，允许 Claude 在会话间读写笔记，实现主动记忆管理。",
-   "type": "浏览器插件",
-   "topic": "Agent 框架",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-11-01",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-11-01"
-  },
-  {
    "url": "https://www.v2ex.com/t/1252390#reply0",
    "title": "Railse：一个人同时开几个 AI 编程 agent，审批推到手机上点一下",
    "titleEn": "",
@@ -2676,20 +2732,6 @@
    "firstSeen": "2026-10-17"
   },
   {
-   "url": "https://www.v2ex.com/t/1251722#reply0",
-   "title": "做了一个 AI 图片创作工作台，想听听大家的使用反馈",
-   "titleEn": "",
-   "summary": "开发者推出一款名为 seedream55ai 的 AI 图片创作网站，围绕商品图、海报及人像写真等场景整合提示词与生成入口，采用按账户积分计费模式。",
-   "type": "Web 应用",
-   "topic": "内容生成",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-26",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-10-26"
-  },
-  {
    "url": "https://embodsi.com/",
    "title": "Embodsi - 浏览器中的大模型驱动多端3D社交世界",
    "titleEn": "Show HN: Embodsi – Embodied Super Intelligence",
@@ -2954,20 +2996,6 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-10-13"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1250448#reply0",
-   "title": "做了个不用写提示词、会学习喜好的本地 AI 生图应用",
-   "titleEn": "",
-   "summary": "开源本地生图工具 Pictide，基于 Danbooru 词库自动组合提示词，通过用户点赞/点踩反馈学习偏好，支持固定元素，数据本地存储。",
-   "type": "其他",
-   "topic": "模型与推理",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-21",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-10-21"
   },
   {
    "url": "https://github.com/FramY2/ctxwise",
@@ -3278,20 +3306,6 @@
    "firstSeen": "2026-10-13"
   },
   {
-   "url": "https://www.reddit.com/r/SideProject/comments/1x70rmy/i_vibecoded_a_gtastyle_openworld_game_that_runs/",
-   "title": "浏览器端GTA风格开放世界游戏：基于Claude Code构建",
-   "titleEn": "I vibe-coded a GTA-style open-world game that runs in the browser (alpha, feedback welcome)",
-   "summary": "18岁开发者Louis利用Opus 5.5配合Claude Code，在学校之余构建了可在浏览器中运行的GTA风格沙盒游戏Alpha版本。游戏包含老城区地图、驾驶和城市漫游功能，无需下载即可体验。",
-   "type": "Web 应用",
-   "topic": "工程实践",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-10-16",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-10-16"
-  },
-  {
    "url": "https://www.v2ex.com/t/1247495#reply0",
    "title": "[开源自部署] 芯语伴 SprechMate，和 AI 练口语纠音（23 种语言），填 API 接近免费用",
    "titleEn": "",
@@ -3416,20 +3430,6 @@
    "score": 8.5,
    "rel": 9,
    "firstSeen": "2026-10-08"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1247891#reply0",
-   "title": "iterm-agents：在 iTerm2 侧栏查看多个编程 agent 的状态",
-   "titleEn": "",
-   "summary": "iTerm2 插件 iterm-agents 在 Toolbelt 侧栏展示 Claude Code、Codex 等 5 种 Agent 状态，支持 Git 仓库分组、搜索及跳转。项目处于早期阶段，代码开源。",
-   "type": "浏览器插件",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-12",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-10-12"
   },
   {
    "url": "https://github.com/wanderingstan/vibeconf-app",
