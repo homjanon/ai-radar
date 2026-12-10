@@ -1,12 +1,14 @@
 {
- "updated": "2026-12-09 19:30",
+ "updated": "2026-12-10 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
   "CLI 工具",
+  "Desktop 工具",
   "Web 应用",
   "其他",
   "内容生成",
+  "后端服务",
   "效率工具",
   "数据分析",
   "桌面工具",
@@ -15,6 +17,34 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1263418#reply1",
+   "title": "做了一个「游戏领航师」，让你平时已经在用的 AI 助理直接看懂 Steam 游戏陪你玩",
+   "titleEn": "",
+   "summary": "开发者推出“游戏领航师”工具，通过只读当前游戏画面与存档，让用户现有的 AI 助理在不剧透的前提下实时提供 Steam 游戏攻略辅助。",
+   "type": "Desktop 工具",
+   "topic": "Agent 应用",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-10",
+   "score": 9.0,
+   "rel": 9,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1263461#reply0",
+   "title": "Casdoor v4.35.0：令牌可以用 ML-DSA 抗量子签名了，附实测的令牌大小",
+   "titleEn": "",
+   "summary": "开源 IAM 平台 Casdoor 发布 v4.35.0 版本，正式支持 ML-DSA 抗量子签名及混合签名模式，并提供密码资产清单与一键迁移功能以应对未来安全标准。",
+   "type": "后端服务",
+   "topic": "开源项目",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-10",
+   "score": 8.6,
+   "rel": 8,
+   "firstSeen": "2026-12-10"
+  },
   {
    "url": "https://www.v2ex.com/t/1263411#reply0",
    "title": "Claude Code 最慢的环节，是坐在电脑前的你（UULink 定时任务，第三帖）",
@@ -58,6 +88,34 @@
    "firstSeen": "2026-12-09"
   },
   {
+   "url": "https://github.com/csa7mdm/mizan",
+   "title": "Mizan 1.5：零依赖本地优先 MCP 枢纽与多智能体操作系统",
+   "titleEn": "Show HN: Mizan 1.5 – Zero-dep local-first MCP hub and multi-agent OS (Node 24)",
+   "summary": "Mizan 1.5 是一款基于 Node 24 的零依赖本地优先工具，作为多智能体控制平面编排 Claude Code、Codex 等编码代理，提供实时日志监控、暂停/恢复操作及多模型对比竞技场，支持公平配额管理。",
+   "type": "CLI 工具",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-10",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-12-10"
+  },
+  {
+   "url": "https://tutki.app/",
+   "title": "Tutki：支持智能体辅助的秒级编译 LaTeX 编辑器",
+   "titleEn": "Show HN: Tutki – LaTeX editor with sub-second compile and agentic support",
+   "summary": "Tutki 是一款在线 LaTeX 编辑器，编译速度比 Overleaf 免费层快 4 倍，通过 MCP 支持 Claude Code 等编码代理自动修复编译错误，并具备协作与参考文献管理功能，旨在取代即将停服的项目。",
+   "type": "Web 应用",
+   "topic": "工具发布",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-10",
+   "score": 8.2,
+   "rel": 8,
+   "firstSeen": "2026-12-10"
+  },
+  {
    "url": "https://nocompiler.dev/",
    "title": "NoCompiler：用 Lean 4 验证 AI 优化二进制的安全性与等价性",
    "titleEn": "Show HN: NoCompiler – Let AI optimize binaries directly, verified in Lean 4",
@@ -70,6 +128,20 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-12-09"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1263443#reply5",
+   "title": "分享一个新的全平台推送通知工具，欢迎体验！",
+   "titleEn": "",
+   "summary": "现代推送通知工具“喵 Push”支持全平台适配，提供一键 Claude Code 等 AI 智能体接入能力、富文本渲染及多设备组管理功能。",
+   "type": "Web 应用",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-10",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-10"
   },
   {
    "url": "https://www.v2ex.com/t/1261717#reply1",
@@ -184,6 +256,20 @@
    "firstSeen": "2026-12-06"
   },
   {
+   "url": "https://www.v2ex.com/t/1263450#reply0",
+   "title": "做了 6 个免登录、纯浏览器本地运行的阅读与 MCP 小工具（Kindle/微信读书清洗、MCP 配置生成、挖空自测、卡片图）",
+   "titleEn": "",
+   "summary": "开发者推出了 6 款完全免费且纯前端本地运行的阅读与开发辅助小工具，涵盖 MCP 客户端配置生成、Kindle 笔记清洗、Anki 卡片生成等高频需求。",
+   "type": "Web 应用",
+   "topic": "效率工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-10",
+   "score": 7.5,
+   "rel": 7,
+   "firstSeen": "2026-12-10"
+  },
+  {
    "url": "https://www.v2ex.com/t/1261728#reply0",
    "title": "[开源] cospan: 让 Codex、Claude Code 与 AGY 互相协作",
    "titleEn": "",
@@ -210,6 +296,20 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-02"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1263458#reply0",
+   "title": "分享一个自己做的小众工具：把照片转成能直接进热敏打印机的纹身转印稿",
+   "titleEn": "",
+   "summary": "开发者针对纹身师工作流痛点推出 Web 工具 Design Tattoo Stencil，支持本地提线、AI 语义去噪、一键镜像及 1:1 分页 PDF 打印。",
+   "type": "Web 应用",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-10",
+   "score": 7.4,
+   "rel": 6,
+   "firstSeen": "2026-12-10"
   },
   {
    "url": "https://www.v2ex.com/t/1262594#reply0",
@@ -450,20 +550,6 @@
    "firstSeen": "2026-12-02"
   },
   {
-   "url": "https://pallakatos.github.io/neurogit-gfn/demo/",
-   "title": "NeuroGit-GFN：像 Git 一样追踪 LLM 知识与行为编辑",
-   "titleEn": "Show HN: NeuroGit-GFN – Edit LLM knowledge and behavior, tracked like Git",
-   "summary": "该工具允许像 Git 一样追踪 LLM 知识和行为的变更，提供演示环境，旨在解决大模型微调或知识更新过程中的版本管理和回溯问题。",
-   "type": "效率工具",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-12-05",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-12-05"
-  },
-  {
    "url": "https://www.v2ex.com/t/1260543#reply0",
    "title": "[开源] 受 Hermes 启发，做了个会记经验的 AI 浏览器插件",
    "titleEn": "",
@@ -546,20 +632,6 @@
    "score": 8.5,
    "rel": 7,
    "firstSeen": "2026-11-30"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1261939#reply0",
-   "title": "蹭了一下 Spotify Wrapped 的热点，做了个寻找音乐双胞胎的网站 AudioTwin",
-   "titleEn": "",
-   "summary": "利用 Codex 快速开发的音乐匹配网站 AudioTwin 上线，支持截图 OCR 本地识别与音乐品味相似度测试。技术栈涵盖 Cloudflare Workers，未调用付费 API。",
-   "type": "Web 应用",
-   "topic": "AI 开发",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-04",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-12-04"
   },
   {
    "url": "https://www.v2ex.com/t/1260446#reply0",
@@ -700,20 +772,6 @@
    "score": 7.7,
    "rel": 8,
    "firstSeen": "2026-11-30"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1261047#reply2",
-   "title": "GPT Ads、Google Ads、Meta Ads、Microsoft Ads、Amazon Ads 和 TikTok Ads 全平台覆盖的 MCP",
-   "titleEn": "",
-   "summary": "OCTER 团队发布广告 MCP，覆盖六大主流广告平台。支持在 WorkBuddy、Claude Code 等 AI 环境中通过自然语言查询花费、转化数据。MCP 接入永久免费，提供只读权限选项，可生成周报复盘。",
-   "type": "其他",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-01",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-12-01"
   },
   {
    "url": "https://www.v2ex.com/t/1260460#reply0",
@@ -1066,20 +1124,6 @@
    "firstSeen": "2026-11-19"
   },
   {
-   "url": "https://www.v2ex.com/t/1258818#reply1",
-   "title": "同时开着三个 AI Agent，它们轮流等我点「同意」，于是我做了个统一通知的手表 App",
-   "titleEn": "",
-   "summary": "开发者制作 xalfred 手表及手机 App，作为 AI Agent 统一通知平台。通过 MCP 协议接收多个 Agent 的状态、审批请求及报错，支持在 Apple Watch 上完成同意、选择等操作，解决多 Agent 并行时的注意力瓶颈。",
-   "type": "移动 App",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-22",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-11-22"
-  },
-  {
    "url": "https://github.com/samvallad33/vestige",
    "title": "Rust 编写的无 LLM 确定性 Agent 记忆引擎 Vestige",
    "titleEn": "Show HN: A deterministic agent memory engine in Rust with no LLM",
@@ -1148,20 +1192,6 @@
    "score": 8.2,
    "rel": 8,
    "firstSeen": "2026-11-17"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1258361#reply1",
-   "title": "给 Google Antigravity 做了套状态监控套件：支持 2.0 桌面端右侧常驻面板 + CLI 状态栏（实时 tok/s 速度趋势、缓存命中率、剩余额度，100% 本地只读零风控）",
-   "titleEn": "",
-   "summary": "开发者为 Google Antigravity 工具开发本地状态监控套件 agy-statusline。支持实时显示 tok/s 速度、缓存命中率及额度余量，覆盖桌面端与 CLI，代码 100% 本地只读，解决模型响应延迟监控黑盒问题。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-20",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-11-20"
   },
   {
    "url": "https://www.v2ex.com/t/1256266#reply0",
@@ -1302,20 +1332,6 @@
    "score": 8.2,
    "rel": 8,
    "firstSeen": "2026-11-15"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1257836#reply0",
-   "title": "ConvoExport：把一条 ChatGPT / Claude 对话导出成 Markdown、DOCX 或打印版",
-   "titleEn": "",
-   "summary": "ConvoExport 是 Edge 浏览器扩展，将 ChatGPT/Claude 对话导出为 Markdown、DOCX 或打印版，保留角色顺序。实测 14 回合对话导出 6KB，5 回合导出 30KB，发现页面加载后需等待 30 秒水合完成才能正确识别角色。Claude 适配器因 Cloudflare 拦截暂未真站实测。本地运行无数据上传。",
-   "type": "浏览器插件",
-   "topic": "工具开发",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-18",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-11-18"
   },
   {
    "url": "https://www.reddit.com/r/SideProject/comments/1xy2xw0/speeku_a_fully_offline_brazilian_portuguese/",
@@ -2212,20 +2228,6 @@
    "score": 10.0,
    "rel": 9,
    "firstSeen": "2026-10-27"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1254557#reply0",
-   "title": "做了个免登录、AI 能直接提交的 AI 导航站",
-   "titleEn": "",
-   "summary": "构建 aisaasdir.com 导航站，支持免登录直接提交链接，并通过/submit.md 接口让 Claude Code、Codex 等 Agent 自动读取说明完成提交、打标及验证，无需人工填表，支持挂 Badge 获取 Dofollow 链接。",
-   "type": "Web 应用",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-05",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-11-05"
   },
   {
    "url": "https://www.v2ex.com/t/1253311#reply1",
