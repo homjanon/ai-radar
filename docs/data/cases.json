@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10 08:10",
+ "updated": "2026-12-11 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -142,6 +142,20 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-12-10"
+  },
+  {
+   "url": "https://github.com/usehoplite/cine3",
+   "title": "Cine3：面向代理的电影后期制作环境",
+   "titleEn": "Show HN: Cinema Production Environment for Agents",
+   "summary": "开源项目 Cine3 为 AI 代理提供电影后期制作工作区，支持使用 Wave 剪辑、Blender 渲染、OpenTimelineIO 交换时间线，并通过 BagIt 验证存档。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-11",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-11"
   },
   {
    "url": "https://www.v2ex.com/t/1261717#reply1",
@@ -394,20 +408,6 @@
    "score": 8.4,
    "rel": 8,
    "firstSeen": "2026-12-05"
-  },
-  {
-   "url": "https://github.com/EveningStudy/verre",
-   "title": "Verre：轻量级 Rust 编写的 AI CLI 统一前端",
-   "titleEn": "Show HN: Verre, a 14MB Rust UI for Claude Code, Codex, and ACP CLIs",
-   "summary": "Verre 是一个约 14MB 的 Rust 单二进制文件，提供统一 UI 操作 Claude Code、Codex 等 CLI 工具。它不注入额外提示词，避免干扰原有 Agent 框架，支持多平台。",
-   "type": "桌面工具",
-   "topic": "Agent 工具",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-12-08",
-   "score": 7.4,
-   "rel": 8,
-   "firstSeen": "2026-12-08"
   },
   {
    "url": "https://www.v2ex.com/t/1262300#reply0",
