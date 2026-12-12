@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11 08:10",
+ "updated": "2026-12-12 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -17,6 +17,20 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1263991#reply0",
+   "title": "[开源] Python 网关太重、第三方中转不敢过源码，我们用 Go 1.26 写了轻量的自托管 AI 安全网关 BosAPI（适配 Claude Code / Codex + 内存级密钥脱敏）",
+   "titleEn": "",
+   "summary": "团队开源 Go 1.26 编写的自托管 AI 网关 BosAPI，解决主 Key 管理难及源码泄露风险。支持 Claude Code/Codex 多协议路由，内置内存级密钥脱敏与 5 语种管理后台。提供 MIT 协议 GitHub 仓库、MCP Server 及离线扫描工具，单二进制 60 秒部署，无抽成。",
+   "type": "CLI 工具",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-12",
+   "score": 9.7,
+   "rel": 9,
+   "firstSeen": "2026-12-12"
+  },
   {
    "url": "https://www.v2ex.com/t/1263418#reply1",
    "title": "做了一个「游戏领航师」，让你平时已经在用的 AI 助理直接看懂 Steam 游戏陪你玩",
@@ -44,6 +58,34 @@
    "score": 8.6,
    "rel": 8,
    "firstSeen": "2026-12-10"
+  },
+  {
+   "url": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
+   "title": "AntiGravity Unreal Studio：无头 UE5 与 Blender Agent 框架",
+   "titleEn": "Show HN: AntiGravity Unreal Studio– Headless UE5.9 and Blender Bpy Agent Harness",
+   "summary": "该工具在 Google Antigravity 环境中提供针对 Unreal Engine 5.6-5.9 和 Blender 的多 Agent 框架。包含 UBT/CLI MCP 桥接和 .uasset 安全钩子，支持无头模式运行。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-12",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-12"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1264040#reply0",
+   "title": "我做了一个 iOS App，把 Claude、Codex、DeepSeek 等 AI 编程套餐的额度放进一个仪表盘",
+   "titleEn": "",
+   "summary": "开发者发布开源 iOS 应用 TokenGauge，聚合 Claude、Codex、Gemini 等多家 AI 编程套餐额度。支持多账号管理、桌面/锁屏组件、灵动岛实时活动及 Apple Watch 表盘，提供 30 天用量历史与耗尽时间预测。应用本地优先，无后端与埋点，凭据仅存钥匙串，MIT 协议开源。",
+   "type": "移动 App",
+   "topic": "效率工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-12",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-12"
   },
   {
    "url": "https://www.v2ex.com/t/1263411#reply0",
@@ -100,6 +142,20 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-12-10"
+  },
+  {
+   "url": "https://tureluren.github.io/hinmil/",
+   "title": "HinMil：使用 Haskell 风格注释为 JavaScript 提供类型检查",
+   "titleEn": "Show HN: Type-checking JavaScript with Haskell-like comments",
+   "summary": "开源工具 HinMil 允许在普通 .js 文件中通过注释定义 Haskell 风格类型，利用推理引擎自动检查类型匹配。支持 VS Code 等编辑器及 CLI，无需编译或迁移，保持代码原样运行。",
+   "type": "CLI 工具",
+   "topic": "开发工具",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-12",
+   "score": 7.8,
+   "rel": 7,
+   "firstSeen": "2026-12-12"
   },
   {
    "url": "https://tutki.app/",
@@ -310,20 +366,6 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-02"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1263458#reply0",
-   "title": "分享一个自己做的小众工具：把照片转成能直接进热敏打印机的纹身转印稿",
-   "titleEn": "",
-   "summary": "开发者针对纹身师工作流痛点推出 Web 工具 Design Tattoo Stencil，支持本地提线、AI 语义去噪、一键镜像及 1:1 分页 PDF 打印。",
-   "type": "Web 应用",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-10",
-   "score": 7.4,
-   "rel": 6,
-   "firstSeen": "2026-12-10"
   },
   {
    "url": "https://www.v2ex.com/t/1262594#reply0",
@@ -4106,34 +4148,6 @@
    "firstSeen": "2026-09-30"
   },
   {
-   "url": "https://github.com/idk-arsh/data-agent-rules",
-   "title": "数据代理规则库：防止 AI Agent 破坏数据仓库",
-   "titleEn": "Show HN: Rules that stop AI agents from wrecking your warehouse, with an eval",
-   "summary": "开源项目提供一套针对 AI 数据代理的规则及评估工具，限制其操作以保护数据仓库安全。通过自动化测试和 CI 流程验证代理行为，防止因指令误解或幻觉导致的数据损坏或违规删除。",
-   "type": "Agent 工作流",
-   "topic": "安全风控",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-09-30",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-09-30"
-  },
-  {
-   "url": "https://layout.link/",
-   "title": "Layout：通过 AI 和短信实现任意餐厅订餐",
-   "titleEn": "Show HN: Layout – Order food anywhere with AI",
-   "summary": "Layout 允许用户通过文字指令（如“星巴克冰美式”）在几乎任何美国餐厅进行 AI 订餐。系统支持短信、iOS 应用及 MCP 客户端（如 ChatGPT）操作，自动构建购物车并安全下单，开发者可接入其基础设施。",
-   "type": "移动 App",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-09-30",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-09-30"
-  },
-  {
    "url": "https://www.v2ex.com/t/1245576#reply1",
    "title": "做了个漫画生成器：基于 HF AI Comic Factory，补了角色一致性和故事连续性",
    "titleEn": "",
@@ -4201,20 +4215,6 @@
    "firstSeen": "2026-09-29",
    "score": 7.7,
    "rel": 8
-  },
-  {
-   "url": "https://jevstiller.pages.dev/posts/the-guarantee/",
-   "title": "Jevstiller：带分歧界限的本地模型蒸馏方案",
-   "titleEn": "Show HN: Jevstiller – Distill Jev into a local model, with a disagreement bound",
-   "summary": "提出将 Jev 模型蒸馏至本地模型的方法，创新点在于引入“分歧界限”概念，确保在模型压缩过程中保持输出一致性，提升本地推理的可靠性。",
-   "type": "模型与推理",
-   "topic": "论文方法",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-09-29",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-09-29"
   }
  ]
 }
