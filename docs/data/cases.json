@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-12 08:10",
+ "updated": "2026-12-13 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -44,6 +44,34 @@
    "score": 9.0,
    "rel": 9,
    "firstSeen": "2026-12-10"
+  },
+  {
+   "url": "https://eremoterra.com/",
+   "title": "Eremoterra：构建为 MCP 的慢节奏模拟人生游戏",
+   "titleEn": "Show HN: A slow SIM game built as an MCP with AI agent as client",
+   "summary": "这是一款基于 MCP 协议的模拟游戏，AI Agent 作为客户端扮演殖民者角色。用户可在地球任意地点建立定居点，AI 居民拥有独立记忆与目标，并随地球地块被认领比例动态涨价。",
+   "type": "Web 应用",
+   "topic": "Agent 应用",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-13",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-11-06"
+  },
+  {
+   "url": "https://github.com/Dukotah/hv",
+   "title": "hv：原生支持 Windows 的 Agent 终端多路复用器",
+   "titleEn": "Show HN: HV a terminal multiplexer for agents that runs natively on Windows",
+   "summary": "hv 是一款专为编码 Agent 设计的终端多路复用器。它通过后台守护进程管理 Claude Code、Codex 等多个 CLI 工具，支持任务优先级排序和窗口关闭后的状态持久化，解决多 Agent 并行调试的界面管理难题。",
+   "type": "CLI 工具",
+   "topic": "Agent 工具",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-13",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-13"
   },
   {
    "url": "https://www.v2ex.com/t/1263461#reply0",
@@ -1710,20 +1738,6 @@
    "score": 8.2,
    "rel": 8,
    "firstSeen": "2026-11-08"
-  },
-  {
-   "url": "https://eremoterra.com/",
-   "title": "Eremoterra：基于 MCP 的开放世界文字冒险游戏",
-   "titleEn": "Show HN: Open-world text adventure played through AI agents",
-   "summary": "实验性项目，将游戏逻辑封装在 MCP 中。玩家操控 Agent 在模拟地球（2.33 亿地块）中探索，服务端返回事实而非叙事。使用 Rust 和 RocksDB，地图内存映射 1.9GB，实现实时天气与潮汐模拟。",
-   "type": "Web 应用",
-   "topic": "Agent 应用",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-06",
-   "score": 8.7,
-   "rel": 9,
-   "firstSeen": "2026-11-06"
   },
   {
    "url": "https://ajx.dev/",
@@ -4130,20 +4144,6 @@
    "src": "apps",
    "lastSeen": "2026-09-30",
    "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-09-30"
-  },
-  {
-   "url": "https://www.reddit.com/r/SideProject/comments/1wtxzrw/bruto_a_task_board_that_lives_in_your_repo_for/",
-   "title": "Bruto：嵌入代码仓库的任务看板，为 AI 协作设计",
-   "titleEn": "Bruto: a task board that lives in your repo, for you and your AI",
-   "summary": "Bruto 是一个任务看板，笔记存储在项目的 .bruto/workspace.json 文件中。用户可添加文件、链接或截图作为任务上下文，一键复制为 Markdown 供 AI 使用。支持 Claude Code 和 Cursor 等编码 Agent 直接处理任务。",
-   "type": "效率工具",
-   "topic": "Agent 工具",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-09-30",
-   "score": 7.5,
    "rel": 8,
    "firstSeen": "2026-09-30"
   },
