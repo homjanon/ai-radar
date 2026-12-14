@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13 08:10",
+ "updated": "2026-12-14 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -17,6 +17,20 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1264380#reply0",
+   "title": "开源了一个 Google Antigravity 2.0 极简侧边栏任务启动台 agy-run（零配置支持 12+ 语言生态 + IDEA / VS Code，0 依赖 / 空闲 0 Token）",
+   "titleEn": "",
+   "summary": "推出纯 Node.js 开发的轻量级 Sidecar 插件 agy-run，零配置自动发现 12+ 语言生态及主流 IDE 任务，实现空闲 0 Token 消耗与原生终端日志联动。",
+   "type": "CLI 工具",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-14",
+   "score": 9.3,
+   "rel": 8,
+   "firstSeen": "2026-12-14"
+  },
   {
    "url": "https://www.v2ex.com/t/1263991#reply0",
    "title": "[开源] Python 网关太重、第三方中转不敢过源码，我们用 Go 1.26 写了轻量的自托管 AI 安全网关 BosAPI（适配 Claude Code / Codex + 内存级密钥脱敏）",
@@ -86,6 +100,20 @@
    "score": 8.6,
    "rel": 8,
    "firstSeen": "2026-12-10"
+  },
+  {
+   "url": "https://superglass.dev/",
+   "title": "Superglass：支持 Agent 交互的 2D/3D 架构图绘制工具",
+   "titleEn": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
+   "summary": "Superglass 是本地运行的图表工具，提供 CLI、MCP 接口及 AI Agent 技能支持。具备 2D/3D 层叠渲染和嵌套爆炸图功能，内置 AI 架构形状。Agent 可通过指令修改图表或解读项目架构，支持 CI 管道集成。",
+   "type": "桌面工具",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-14",
+   "score": 7.5,
+   "rel": 7,
+   "firstSeen": "2026-12-14"
   },
   {
    "url": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
@@ -4102,34 +4130,6 @@
    "src": "apps",
    "lastSeen": "2026-10-01",
    "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-01"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1245909#reply1",
-   "title": "用 Claude 做了个开源五子棋，接入 Rapfi 当最终 BOSS，欢迎来挑战",
-   "titleEn": "",
-   "summary": "基于 Claude Code 开发的开源浏览器五子棋，接入 Gomocup 冠军引擎 Rapfi 作为终极对手。引擎编译为 WebAssembly 仅 1.3MB，可在一秒内搜索 70 万局面并推演 20 余步。使用 PixiJS 开发，支持 Web Worker 异步计算及跨设备存档。",
-   "type": "Web 应用",
-   "topic": "开源生态",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-01",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-10-01"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1245935#reply0",
-   "title": "AI Agent 的能力上限由模型决定，行为的可靠性与一致性由规则体系决定。",
-   "titleEn": "",
-   "summary": "作者提出 Agent 开发中模型决定能力上限，规则体系决定可靠性。推荐通过编写 Agent 规则文档，将“必须/禁止”约束转化为程序节点，解决复杂任务中模型自由发挥导致的不一致问题，强调规则对长任务的重要性。",
-   "type": "其他",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-01",
-   "score": 7.5,
    "rel": 8,
    "firstSeen": "2026-10-01"
   },
