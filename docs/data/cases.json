@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14 08:10",
+ "updated": "2026-12-15 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -44,6 +44,20 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-12"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1264710#reply0",
+   "title": "用 Rust + Tauri 写了个免费文字转语音工具，5MB，支持 Markdown 洗正文和点击跳播",
+   "titleEn": "",
+   "summary": "开发者发布开源桌面工具 Text to Voice Studio，基于 Tauri 2.0 和 Rust，macOS 安装包仅 5MB。直接调用微软 Edge 语音接口，无需 API Key，内置 310+ 音色。支持 Markdown 清洗、段落级缓存重跑、时间戳高亮跳转及 MCP 服务接入 Agent。",
+   "type": "桌面工具",
+   "topic": "开源工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-15",
+   "score": 7.8,
+   "rel": 7,
+   "firstSeen": "2026-12-15"
   },
   {
    "url": "https://www.v2ex.com/t/1263418#reply1",
@@ -3931,20 +3945,6 @@
    "type": "桌面工具",
    "topic": "Agent 工作流",
    "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-04",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-10-04"
-  },
-  {
-   "url": "https://agentiloop.ai/",
-   "title": "macOS 本地多任务智能体 AgentiLoop",
-   "titleEn": "Show HN: AgentiLoop Agent Mac GUI Agent Loop for macOS 14.6 or Later",
-   "summary": "AgentiLoop 是一款 macOS 图形界面智能体，支持 14.6 以上系统。新增 Auto-Pilot 模式，接收目标后自动拆解为多周期任务循环执行，直至达成目标，无需时间框架限制，实现任务自动化。",
-   "type": "桌面工具",
-   "topic": "Agent 框架",
-   "block": "Show HN",
    "src": "apps",
    "lastSeen": "2026-10-04",
    "score": 7.5,
