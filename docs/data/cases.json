@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15 08:10",
+ "updated": "2026-12-16 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -44,6 +44,34 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-12"
+  },
+  {
+   "url": "https://www.polydag.com/",
+   "title": "Polydag：高吞吐量 Agent 工作流编译器",
+   "titleEn": "Show HN: Polydag is a compiler for high volume agentic workflows",
+   "summary": "将高并发 AI 工作流编译以优化执行速度并降低成本，同时保持输出质量，主要针对大规模 Agent 任务场景。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-16",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-12-16"
+  },
+  {
+   "url": "https://github.com/Hash-7777/HashGentic-CLI",
+   "title": "HashGentic-CLI：基于 Rust 的本地化编码智能体",
+   "titleEn": "Show HN: RS HashGentic-CLI Coding Agent, Built by Rust, Compatible with Ollama",
+   "summary": "Rust 开发的单文件 CLI 编码工具，支持 Ollama 本地模型，通过测试验证代码变更，具备沙箱与撤销机制。",
+   "type": "CLI 工具",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-16",
+   "score": 8.2,
+   "rel": 8,
+   "firstSeen": "2026-12-16"
   },
   {
    "url": "https://www.v2ex.com/t/1264710#reply0",
@@ -3630,20 +3658,6 @@
    "firstSeen": "2026-10-06"
   },
   {
-   "url": "https://www.reddit.com/r/SideProject/comments/1x1zrng/we_did_it/",
-   "title": "AI Agent 效率突破：Foreman V2 大幅降低成本",
-   "titleEn": "WE DID IT!",
-   "summary": "团队宣布 Foreman V2 在 124 次基准测试中显著降低 AI Agent 运行成本：估算成本减少 54.3%，输入 Token 减少 76.6%，历史上下文减少 96.7%。通过移除不必要的编排实现此效率飞跃。",
-   "type": "Agent 工作流",
-   "topic": "Agent 优化",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-10-10",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-10-10"
-  },
-  {
    "url": "https://www.v2ex.com/t/1246951#reply3",
    "title": "国庆没怎么休息，折腾出了小红书 30 天 1206 万曝光，顺手开源了一套 AI 视频 Skills",
    "titleEn": "",
@@ -3936,20 +3950,6 @@
    "score": 8.7,
    "rel": 9,
    "firstSeen": "2026-09-30"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1246327#reply0",
-   "title": "给 Touch Bar 做了个新用途：直接看 Codex / Claude Code 是在工作，还是已经做完",
-   "titleEn": "",
-   "summary": "开发者为 Mac Touch Bar 新增 AI 编程状态显示功能。当 Codex 或 Claude Code 运行时，图标变为像素小屏播放字符雨，完成后显示 OK。支持多工具状态监控，通过复制提示词让智能体自检并接入 hook，无需频繁切换窗口。",
-   "type": "桌面工具",
-   "topic": "Agent 工作流",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-04",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-10-04"
   },
   {
    "url": "https://www.v2ex.com/t/1246040#reply0",
