@@ -1,54 +1,56 @@
 {
- "generated_at": "2026-11-16 08:10",
+ "generated_at": "2026-12-17 08:10",
  "counts": {
-  "total": 136,
-  "repeat": 71,
+  "total": 149,
+  "repeat": 50,
   "byLevel": {
    "top": 15,
-   "watch": 48,
-   "normal": 73
+   "watch": 52,
+   "normal": 82
   }
  },
  "sources": [
   {
    "id": "openai-news",
    "ok": true,
-   "via": "rsshub.ktachibana.party",
+   "via": "rsshub.rssforever.com",
    "n": 6,
    "raw": 10,
    "diag": [
     "openai.com:desc中位151<300跳过",
-    "rsshub.ktachibana.party:OK(10条/desc6654)"
+    "rsshub.ktachibana.party:TimeoutError",
+    "rsshub.rssforever.com:OK(10条/desc11872)"
    ]
   },
   {
    "id": "openai-research",
    "ok": true,
-   "via": "rsshub.ktachibana.party",
+   "via": "rsshub.rssforever.com",
    "n": 3,
    "raw": 10,
    "diag": [
-    "rsshub.ktachibana.party:OK(10条/desc9523)"
+    "rsshub.ktachibana.party:TimeoutError",
+    "rsshub.rssforever.com:OK(10条/desc9235)"
    ]
   },
   {
    "id": "anthropic-news",
    "ok": true,
    "via": "rsshub.ktachibana.party",
-   "n": 3,
+   "n": 6,
    "raw": 10,
    "diag": [
-    "rsshub.ktachibana.party:OK(10条/desc3289)"
+    "rsshub.ktachibana.party:OK(10条/desc3145)"
    ]
   },
   {
    "id": "deepmind-blog",
    "ok": true,
    "via": "deepmind.google",
-   "n": 6,
+   "n": 8,
    "raw": 100,
    "diag": [
-    "deepmind.google:OK(100条/desc107)"
+    "deepmind.google:OK(100条/desc105)"
    ]
   },
   {
@@ -58,18 +60,19 @@
    "n": 6,
    "raw": 20,
    "diag": [
-    "blog.google:OK(20条/desc120)"
+    "blog.google:OK(20条/desc126)"
    ]
   },
   {
    "id": "hf-blog",
    "ok": true,
-   "via": "rsshub.ktachibana.party",
+   "via": "rsshub.rssforever.com",
    "n": 8,
    "raw": 14,
    "diag": [
     "huggingface.co:desc中位0<500跳过",
-    "rsshub.ktachibana.party:OK(14条/desc11362)"
+    "rsshub.ktachibana.party:TimeoutError",
+    "rsshub.rssforever.com:OK(14条/desc10507)"
    ]
   },
   {
@@ -77,10 +80,10 @@
    "ok": true,
    "via": "rsshub.ktachibana.party",
    "n": 10,
-   "raw": 34,
+   "raw": 38,
    "diag": [
     "huggingface.co:ParseError2",
-    "rsshub.ktachibana.party:OK(34条/desc1493)"
+    "rsshub.ktachibana.party:OK(38条/desc1506)"
    ]
   },
   {
@@ -89,17 +92,17 @@
    "via": null,
    "n": 0,
    "diag": [
-    "export.arxiv.org:RuntimeError"
+    "export.arxiv.org:HTTPError403"
    ]
   },
   {
    "id": "llm-leaderboard",
    "ok": true,
    "via": "raw.githubusercontent.com",
-   "n": 5,
-   "raw": 5,
+   "n": 12,
+   "raw": 12,
    "diag": [
-    "raw.githubusercontent.com:OK(5条/desc45)"
+    "raw.githubusercontent.com:OK(12条/desc45)"
    ]
   },
   {
@@ -127,7 +130,7 @@
    "n": 6,
    "raw": 20,
    "diag": [
-    "hnrss.org:OK(20条/desc173)"
+    "hnrss.org:OK(20条/desc163)"
    ]
   },
   {
@@ -137,7 +140,7 @@
    "n": 6,
    "raw": 20,
    "diag": [
-    "hnrss.org:OK(20条/desc153)"
+    "hnrss.org:OK(20条/desc149)"
    ]
   },
   {
@@ -145,29 +148,29 @@
    "ok": true,
    "via": "mshibanami.github.io",
    "n": 6,
-   "raw": 17,
+   "raw": 12,
    "diag": [
-    "mshibanami.github.io:OK(17条/desc10393)"
+    "mshibanami.github.io:OK(12条/desc6127)"
    ]
   },
   {
    "id": "github-releases",
    "ok": true,
    "via": "github.com",
-   "n": 3,
+   "n": 5,
    "raw": 10,
    "diag": [
-    "github.com:OK(10条/desc212)"
+    "github.com:OK(10条/desc516)"
    ]
   },
   {
    "id": "simonwillison",
    "ok": true,
    "via": "simonwillison.net",
-   "n": 5,
+   "n": 6,
    "raw": 30,
    "diag": [
-    "simonwillison.net:OK(30条/desc957)"
+    "simonwillison.net:OK(30条/desc646)"
    ]
   },
   {
@@ -183,54 +186,65 @@
   {
    "id": "qbitai",
    "ok": true,
-   "via": "rsshub.ktachibana.party",
+   "via": "rsshub.rssforever.com",
    "n": 3,
    "raw": 10,
    "diag": [
-    "rsshub.ktachibana.party:OK(10条/desc4268)"
+    "rsshub.ktachibana.party:TimeoutError",
+    "rsshub.rssforever.com:OK(10条/desc0)"
    ]
   },
   {
    "id": "leiphone-ai",
    "ok": true,
-   "via": "rsshub.ktachibana.party",
-   "n": 5,
+   "via": "rsshub.rssforever.com",
+   "n": 8,
    "raw": 10,
    "diag": [
-    "rsshub.ktachibana.party:OK(10条/desc5508)"
+    "rsshub.ktachibana.party:HTTPError429",
+    "rsshub.rssforever.com:OK(10条/desc3212)"
    ]
   },
   {
    "id": "36kr-ai",
-   "ok": true,
-   "via": "rsshub.ktachibana.party",
-   "n": 6,
-   "raw": 30,
+   "ok": false,
+   "via": null,
+   "n": 0,
    "diag": [
-    "rsshub.ktachibana.party:OK(30条/desc3725)"
+    "rsshub.ktachibana.party:HTTPError429",
+    "rsshub.rssforever.com:desc中位0<300跳过",
+    "rss.injahow.cn:desc中位23<300跳过",
+    "rsshub.isrss.com:TimeoutError",
+    "rsshub.umzzz.com:desc中位0<300跳过",
+    "hub.slarker.me:HTTPError503",
+    "rsshub-balancer.virworks.moe:desc中位0<300跳过"
    ]
   },
   {
    "id": "infoq",
    "ok": true,
-   "via": "rsshub.ktachibana.party",
+   "via": "rsshub.rssforever.com",
    "n": 6,
    "raw": 30,
    "diag": [
-    "rsshub.ktachibana.party:OK(30条/desc2591)"
+    "rsshub.ktachibana.party:HTTPError429",
+    "rsshub.rssforever.com:OK(30条/desc2816)"
    ]
   },
   {
    "id": "solidot",
    "ok": true,
-   "via": "rsshub.isrss.com",
-   "n": 5,
+   "via": "rsshub-balancer.virworks.moe",
+   "n": 3,
    "raw": 20,
    "diag": [
     "rsshub.ktachibana.party:HTTPError429",
     "rsshub.rssforever.com:HTTPError503",
     "rss.injahow.cn:HTTPError404",
-    "rsshub.isrss.com:OK(20条/desc440)"
+    "rsshub.isrss.com:TimeoutError",
+    "rsshub.umzzz.com:HTTPError503",
+    "hub.slarker.me:TimeoutError",
+    "rsshub-balancer.virworks.moe:OK(20条/desc517)"
    ]
   },
   {
@@ -240,7 +254,7 @@
    "n": 8,
    "raw": 20,
    "diag": [
-    "hnrss.org:OK(20条/desc152)"
+    "hnrss.org:OK(20条/desc144)"
    ]
   },
   {
@@ -250,28 +264,27 @@
    "n": 10,
    "raw": 50,
    "diag": [
-    "www.v2ex.com:OK(50条/desc616)"
+    "www.v2ex.com:OK(50条/desc474)"
    ]
   },
   {
    "id": "reddit-sideproject",
-   "ok": true,
-   "via": "www.reddit.com",
-   "n": 8,
-   "raw": 25,
+   "ok": false,
+   "via": null,
+   "n": 0,
    "diag": [
-    "www.reddit.com:OK(25条/desc1083)"
+    "www.reddit.com:HTTPError404"
    ]
   },
   {
    "id": "rh-sspai",
    "ok": true,
    "via": "rsshub.rssforever.com",
-   "n": 3,
+   "n": 6,
    "raw": 10,
    "diag": [
     "rsshub.ktachibana.party:HTTPError429",
-    "rsshub.rssforever.com:OK(10条/desc6765)"
+    "rsshub.rssforever.com:OK(10条/desc5824)"
    ]
   },
   {
@@ -288,8 +301,8 @@
    "id": "_aihot",
    "ok": true,
    "via": "aihot.news",
-   "n": 1,
-   "raw": 1,
+   "n": 12,
+   "raw": 14,
    "diag": [
     "HTTP200"
    ]
@@ -299,7 +312,17 @@
   {
    "id": "arxiv-cs-cl",
    "lane": "paper",
-   "reason": "export.arxiv.org:RuntimeError"
+   "reason": "export.arxiv.org:HTTPError403"
+  },
+  {
+   "id": "36kr-ai",
+   "lane": "cn",
+   "reason": "rsshub.ktachibana.party:HTTPError429; rsshub.rssforever.com:desc中位0<300跳过; rss.injahow.cn:desc中位23<300跳过; rsshub.isrss.com:TimeoutError; rsshub.umzzz.com:desc中位0<300跳过; hub.slarker.me:HTTPError503; rs"
+  },
+  {
+   "id": "reddit-sideproject",
+   "lane": "apps",
+   "reason": "www.reddit.com:HTTPError404"
   }
  ]
 }

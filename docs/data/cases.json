@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16 08:10",
+ "updated": "2026-12-17 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -17,6 +17,34 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1265305#reply0",
+   "title": "第 6 个月开始盈利，一年后为什么还没回本？我开源了一个 IAP 商业模型",
+   "titleEn": "",
+   "summary": "作者开源 IAP Break-Even 工具，模拟 AI 订阅 App 的现金流。通过调整 CPI 和回款时间，测算显示即使第 6 个月净利转正，第 12 个月末因后续服务成本仍可能亏损 80 万美元，揭示现金流转问题。",
+   "type": "数据分析",
+   "topic": "数据分析",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-17",
+   "score": 9.3,
+   "rel": 8,
+   "firstSeen": "2026-12-17"
+  },
+  {
+   "url": "https://news.ycombinator.com/item?id=50928207",
+   "title": "AutoCUA：不劫持屏幕的开源计算机使用库",
+   "titleEn": "Show HN: Computer use open-source library that doesnt hijack you screen",
+   "summary": "AutoCUA 是一个开源库，通过程序化创建独立屏幕运行 Agent 并与用户屏幕实时同步，让用户可随时介入，旨在增强而非完全替代人类操作。",
+   "type": "其他",
+   "topic": "开源工具",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-17",
+   "score": 8.8,
+   "rel": 9,
+   "firstSeen": "2026-12-17"
+  },
   {
    "url": "https://www.v2ex.com/t/1264380#reply0",
    "title": "开源了一个 Google Antigravity 2.0 极简侧边栏任务启动台 agy-run（零配置支持 12+ 语言生态 + IDEA / VS Code，0 依赖 / 空闲 0 Token）",
@@ -72,6 +100,20 @@
    "score": 8.2,
    "rel": 8,
    "firstSeen": "2026-12-16"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1265301#reply0",
+   "title": "用 Codex 做了个小工具：排查 Claude Code / Codex CLI 升级后仍是旧版本",
+   "titleEn": "",
+   "summary": "作者用 Codex 开发 Agent CLI Maintenance 工具，排查 AI CLI 升级后仍运行旧版本的问题。能定位 PATH 冲突、对比多份安装，提供 Rust/TS/Swift SDK 及 JSON 协议，方便集成检测能力。",
+   "type": "CLI 工具",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-17",
+   "score": 7.8,
+   "rel": 8,
+   "firstSeen": "2026-12-17"
   },
   {
    "url": "https://www.v2ex.com/t/1264710#reply0",
@@ -3196,20 +3238,6 @@
    "firstSeen": "2026-10-15"
   },
   {
-   "url": "https://www.v2ex.com/t/1249807#reply0",
-   "title": "我做了一个背单词的小工具，现在扩展成了记忆知识的框架",
-   "titleEn": "",
-   "summary": "作者开源了一个基于 Flask+SQLite 的记忆卡片工具，其核心机制是与 Anki 不同的列表级调度而非单卡独立调度，支持动态 UI 及 AI 生成新卡组，主打长期低压力学习。",
-   "type": "桌面工具",
-   "topic": "效率工具",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-19",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-10-19"
-  },
-  {
    "url": "https://primerkit.ai/",
    "title": "PrimerKit：面向金融市场的 Agent 执行环境",
    "titleEn": "Show HN: PrimerKit, financial market work at agent speed",
@@ -3476,20 +3504,6 @@
    "firstSeen": "2026-10-13"
   },
   {
-   "url": "https://pulseos.finance",
-   "title": "Pulse Local：本地运行的Mac预算应用",
-   "titleEn": "Show HN: Pulse Local, a Mac budgeting app whose AI models run on your machine",
-   "summary": "面向Apple Silicon的Mac预算应用，内置微调的Qwen3 0.6B模型处理本地账务，由4B模型校验，完全离线运行无数据上传。",
-   "type": "移动 App",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-14",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-10-14"
-  },
-  {
    "url": "https://www.seodata.dev/",
    "title": "Seodata.dev：面向AI Agent的免费搜索数据API",
    "titleEn": "Show HN: Seodata.dev (1.1) Free search data for AI agents",
@@ -3530,20 +3544,6 @@
    "score": 8.5,
    "rel": 7,
    "firstSeen": "2026-10-08"
-  },
-  {
-   "url": "https://github.com/triggeredcode/lucid",
-   "title": "Lucid：将口述思考转化为系统架构图的工具",
-   "titleEn": "Show HN: Turn spoken thoughts into system design diagrams",
-   "summary": "Lucid 是一款无障碍工具，允许用户通过语音口述将粗糙想法转化为结构化笔记、图表和表格。使用本地 AI 模型（LM Studio）辅助生成，特别适用于因手伤无法打字的用户进行系统设计沟通。",
-   "type": "桌面工具",
-   "topic": "内容生成",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-13",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-10-13"
   },
   {
    "url": "https://www.v2ex.com/t/1247068#reply1",
