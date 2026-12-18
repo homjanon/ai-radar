@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17 08:10",
+ "updated": "2026-12-18 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -30,6 +30,20 @@
    "score": 9.3,
    "rel": 8,
    "firstSeen": "2026-12-17"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1265549#reply0",
+   "title": "给 Mearl 做了个「AI 油猴」Skill：让 Agent 看完网页 DOM 直接帮你写、试跑和修 Tampermonkey 脚本",
+   "titleEn": "",
+   "summary": "开源 agent-monkey Skill 使 Agent 通过浏览器登录态读取 DOM，直接编写、同步并调试 Tampermonkey 脚本。支持 .user.js 规范、MAIN world 及 GM_* API，通过 CLI 命令实现自动化闭环。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-18",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2026-12-18"
   },
   {
    "url": "https://news.ycombinator.com/item?id=50928207",
@@ -3194,20 +3208,6 @@
    "score": 9.2,
    "rel": 8,
    "firstSeen": "2026-10-14"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1250103#reply1",
-   "title": "做了个群里请客抽麦当劳的小工具，开奖可以自己验算",
-   "titleEn": "",
-   "summary": "基于麦当劳 MCP 接口的「麦从天降」工具，实现群内请客抽奖与自动下单。采用 commit-reveal 机制确保开奖可验证，支持金额上限与防重复。发起人通过 Claude Code 触发，参与人免登录，外卖直达。",
-   "type": "Web 应用",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-20",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-10-20"
   },
   {
    "url": "https://github.com/finereli/whatsapp-mcp",
