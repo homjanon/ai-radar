@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18 08:10",
+ "updated": "2026-12-19 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -17,6 +17,20 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://www.v2ex.com/t/1265833#reply0",
+   "title": "开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）",
+   "titleEn": "",
+   "summary": "开发者开源 Rust 编写的 HaroMemory，采用单文件 SQLite 存储，无向量库依赖。支持 Prefix KV Cache 和 MCP 接口，移动端库仅 529KB，可解决 Agent 换机失忆问题，评测优于传统 RAG。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-19",
+   "score": 9.7,
+   "rel": 9,
+   "firstSeen": "2026-12-19"
+  },
   {
    "url": "https://www.v2ex.com/t/1265305#reply0",
    "title": "第 6 个月开始盈利，一年后为什么还没回本？我开源了一个 IAP 商业模型",
@@ -44,6 +58,20 @@
    "score": 8.7,
    "rel": 9,
    "firstSeen": "2026-12-18"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1265783#reply1",
+   "title": "把个人卡片笔记通过官方 MCP + Agent Skill 接入 Claude Code / Codex：语义检索与「只写闪念」的安全设计",
+   "titleEn": "",
+   "summary": "reminds 笔记应用开源 MCP Server，支持 Claude Code 等接入。设计遵循安全边界，仅开放 4 个工具，禁止 AI 修改正式笔记，只允许写入临时闪念，防止 Prompt Injection 破坏知识库。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-19",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-12-19"
   },
   {
    "url": "https://news.ycombinator.com/item?id=50928207",
@@ -2986,20 +3014,6 @@
    "firstSeen": "2026-10-24"
   },
   {
-   "url": "https://www.forensicdbg.com/post/forensicdbg-s-ai-crash-debugging-gauntlet",
-   "title": "ForensicDbg：针对AI调试工作流的崩溃转储评估基准",
-   "titleEn": "Show HN: AI Crash Debugging Gauntlet",
-   "summary": "ForensicDbg团队构建了崩溃转储评估基准（Gauntlet），用于验证其改进后的核心在AI辅助调试场景下的有效性，提供原始测试数据供参考。",
-   "type": "其他",
-   "topic": "论文方法",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-24",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-10-24"
-  },
-  {
    "url": "https://www.v2ex.com/t/1249844#reply0",
    "title": "分享一个开源项目 Agent8：让只有 Java 8 的 AIX / HP-UX / Solaris 继续当新版 Jenkins 的 agent",
    "titleEn": "",
@@ -3138,20 +3152,6 @@
    "score": 8.4,
    "rel": 8,
    "firstSeen": "2026-10-18"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1250462#reply0",
-   "title": "[分享创造] 做了个图片转可编辑 PPTX 的服务，拿 62 张真实图做了回归",
-   "titleEn": "",
-   "summary": "基于 Agent 循环实现图片元素重建为原生 PPTX，支持文字、形状独立编辑。62 张测试图中 60 张成功，文字召回率≥0.95，单张耗时20-40分钟。",
-   "type": "Web 应用",
-   "topic": "效率工具",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-21",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-10-21"
   },
   {
    "url": "https://github.com/ehnruiz/claude-skills",
