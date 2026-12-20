@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19 08:10",
+ "updated": "2026-12-20 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -30,6 +30,20 @@
    "score": 9.7,
    "rel": 9,
    "firstSeen": "2026-12-19"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1265972#reply0",
+   "title": "开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单",
+   "titleEn": "",
+   "summary": "Pilothouse 是开源项目监控面板，以项目为中心管理架构、流量与服务器，支持内置 Agent 使用 DeepSeek 排障并生成 Codex 工单，提供在线演示。",
+   "type": "Web 应用",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-20",
+   "score": 8.8,
+   "rel": 8,
+   "firstSeen": "2026-12-20"
   },
   {
    "url": "https://www.v2ex.com/t/1265305#reply0",
@@ -100,6 +114,20 @@
    "score": 9.3,
    "rel": 8,
    "firstSeen": "2026-12-14"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1265991#reply0",
+   "title": "分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent",
+   "titleEn": "",
+   "summary": "作者开源 Herdr Ultimate Sidebar 插件，支持在 8 台机器间管理 32 个 Agent，提供 Spaces 与 Agents 双面板，可监控分支、端口及连接状态。",
+   "type": "桌面工具",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-20",
+   "score": 7.5,
+   "rel": 8,
+   "firstSeen": "2026-12-20"
   },
   {
    "url": "https://www.v2ex.com/t/1263991#reply0",
@@ -2958,20 +2986,6 @@
    "firstSeen": "2026-10-22"
   },
   {
-   "url": "https://www.reddit.com/r/SideProject/comments/1xemwml/im_building_my_own_coding_agent_by_combining_the/",
-   "title": "Kelpie Code：整合多工具优势的个人编码 Agent",
-   "titleEn": "I'm building my own coding agent by combining the best ideas I've found in other tools",
-   "summary": "开发者构建编码 Agent Kelpie Code，基于 Pi Agent 并深度集成 Jev 决策模型。利用 Jev 实现近即时上下文压缩和工具路由以降低 Token 消耗，支持语音模式，重点探索生成式 UI（Generative UI）以改变交互方式。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-10-25",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-10-25"
-  },
-  {
    "url": "https://www.reddit.com/r/SideProject/comments/1xaa3io/i_built_vibio_desktop_basically_claude_code_and/",
    "title": "Vibio Desktop：多 Agent 协同工作的 macOS 应用",
    "titleEn": "I built Vibio Desktop, basically Claude Code and Codex agents working as a crew (Mac, free early access)",
@@ -2998,20 +3012,6 @@
    "score": 8.4,
    "rel": 8,
    "firstSeen": "2026-10-21"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1251396#reply0",
-   "title": "自己用 AI 写代码写到肉疼，干脆做了一个多模型网关 + 网页聊天，聊聊踩过的坑",
-   "titleEn": "",
-   "summary": "自研多模型网关 Apixo，单 Key 调用 DeepSeek、Claude 等模型，兼容 OpenAI/Anthropic 格式，提供网页聊天，解决多平台 Key 管理痛点，支持低价计费。",
-   "type": "其他",
-   "topic": "模型与推理",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-24",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-10-24"
   },
   {
    "url": "https://www.v2ex.com/t/1249844#reply0",
