@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-20 08:10",
+ "updated": "2026-12-21 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -46,6 +46,20 @@
    "firstSeen": "2026-12-20"
   },
   {
+   "url": "https://www.v2ex.com/t/1266121#reply0",
+   "title": "打开微信，我有了一个随身 AI 工作台",
+   "titleEn": "",
+   "summary": "开发者通过开源 MCP 工具「微信桥」连接电脑 AI 助手（DeepSeek/豆包）与微信。支持在微信聊天框中通过指令切换不同任务线路，直接接收报告或文件，实现移动端远程监控 AI 工作进度。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-21",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "url": "https://www.v2ex.com/t/1265305#reply0",
    "title": "第 6 个月开始盈利，一年后为什么还没回本？我开源了一个 IAP 商业模型",
    "titleEn": "",
@@ -88,6 +102,58 @@
    "firstSeen": "2026-12-19"
   },
   {
+   "url": "https://github.com/anthropics/rattle/issues/1445",
+   "title": "Show HN: Request for GPU Support in Ant Rattle",
+   "titleEn": "",
+   "summary": "Authored an issue to request cross-vendor multi-device Vulkan GPU support for both graphics and compute. This formal model would unlock a serious leap over all existing GPGPU compilers. Comments U",
+   "type": "效率工具",
+   "topic": "",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-21",
+   "score": 7.8,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "url": "https://dylanlangston.github.io/opds-browser/",
+   "title": "Show HN: Building a custom OPDS browser for an ESP32 e-reader in a day with AI",
+   "titleEn": "",
+   "summary": "Published Time: Sun, 20 Dec 2026 22:30:19 GMT InkApp · Xteink X4 Pro OPDS Browser puts your Calibre-Web library, Project Gutenberg and other OPDS catalogs on your Xteink X4 Pro. Browse the shelves, ",
+   "type": "效率工具",
+   "topic": "",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-21",
+   "score": 7.8,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "url": "https://mktwsk.com/billet/",
+   "title": "Show HN: Billet – Task board for coding agents",
+   "titleEn": "",
+   "summary": "Billet is my cross-platform task management tool, it comes in You can prepare tasks through MCP with coding agents like Claude, Codex, Antigravity, etc. and Billet stores them in a local DB using SQLi",
+   "type": "Agent 工作流",
+   "topic": "",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-21",
+   "score": 7.8,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "url": "https://changegate.us.ci/",
+   "title": "Show HN: ChangeGate – 30-second phone change-order approvals for contractors",
+   "titleEn": "",
+   "summary": "Built for contractors and field trades ## Get extra work approved before you pick up a tool Found a problem behind the wall? Write up the change order in a minute, send it on WhatsApp or by text, an",
+   "type": "效率工具",
+   "topic": "",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-21",
+   "score": 7.8,
+   "firstSeen": "2026-12-21"
+  },
+  {
    "url": "https://news.ycombinator.com/item?id=50928207",
    "title": "AutoCUA：不劫持屏幕的开源计算机使用库",
    "titleEn": "Show HN: Computer use open-source library that doesnt hijack you screen",
@@ -100,6 +166,34 @@
    "score": 8.8,
    "rel": 9,
    "firstSeen": "2026-12-17"
+  },
+  {
+   "url": "https://github.com/tchekov/bonsai-mac",
+   "title": "Bonsai-Mac：16GB 内存 Mac 上的本地长任务编码智能体",
+   "titleEn": "Show HN: Bonsai-Mac – local coding agent on 16+GB Macs for long running tasks",
+   "summary": "针对 16GB 统一内存的 Mac 电脑开发的本地编码智能体。通过任务循环系统和真实编程任务评估，证明在足够耐心的前提下，本地代理可解决中等复杂度的任务，展示了低硬件门槛下的 AI 编程潜力。",
+   "type": "Agent 工作流",
+   "topic": "模型与推理",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-21",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-21"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1266135#reply0",
+   "title": "Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
+   "titleEn": "",
+   "summary": "针对 Unscreen 关停后的市场空白，开发者推出在线 AI 视频去背景工具。支持导出真透明 Alpha 格式（WebM/ProRes 4444），免费版无水印且每日免费额度，付费按次计费，文件隐私处理仅存 24 小时。",
+   "type": "Web 应用",
+   "topic": "内容生成",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-21",
+   "score": 7.5,
+   "rel": 7,
+   "firstSeen": "2026-12-21"
   },
   {
    "url": "https://www.v2ex.com/t/1264380#reply0",
@@ -1880,20 +1974,6 @@
    "firstSeen": "2026-11-10"
   },
   {
-   "url": "https://www.v2ex.com/t/1256010#reply1",
-   "title": "写了一个可以清理 claude code 和 codex 会话存储的工具: cc-clean",
-   "titleEn": "",
-   "summary": "开源工具 cc-clean 专门清理 Claude Code 和 Codex 的会话存储，通过移除 Base64 图片、冗余字段和旧快照来释放磁盘空间，同时保留核心会话记录以供恢复。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-11",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-11"
-  },
-  {
    "url": "https://www.v2ex.com/t/1255401#reply3",
    "title": "想要 Claude Code 控制 Codex， Deepseek 控制 Claude Code, Grob Bot 控制一切，用这个， So easy",
    "titleEn": "",
@@ -1934,20 +2014,6 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-11-07"
-  },
-  {
-   "url": "https://fetchindex.com/calculator/",
-   "title": "FetchIndex：19 家数据抓取 API 成本计算器",
-   "titleEn": "Show HN: FetchIndex – cost calculator for 19 scraping and search APIs",
-   "summary": "FetchIndex 提供 19 家主流数据抓取和搜索 API（如 Zyte、Scrapfly、ScrapingDog）的成本对比计算器。基于 2026-11-04 数据，展示不同场景下的单价及免费额度限制，帮助用户根据请求量选择最具性价比的数据源。",
-   "type": "Web 应用",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-10",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-10"
   },
   {
    "url": "https://github.com/alielmorsy/ywza",
@@ -2018,20 +2084,6 @@
    "score": 8.1,
    "rel": 6,
    "firstSeen": "2026-11-07"
-  },
-  {
-   "url": "https://github.com/SafeScript/safescript",
-   "title": "SafeScript：用于执行不可信代码的安全 JavaScript 子集",
-   "titleEn": "Show HN: SafeScript, a safe version of JavaScript for executing untrusted code",
-   "summary": "SafeScript 是 JavaScript 的严格安全子集，禁用了 eval、new、全局变量等危险特性，可编译为纯 JS 或 PHP，编译器仅需 48KB。旨在提供类似 JSON 的安全计算交换标准，适用于 Web 服务器处理、插件脚本及 AI 代理工具。",
-   "type": "CLI 工具",
-   "topic": "开源代码",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-09",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-09"
   },
   {
    "url": "https://www.v2ex.com/t/1255246#reply5",
@@ -2202,34 +2254,6 @@
    "firstSeen": "2026-11-04"
   },
   {
-   "url": "https://www.v2ex.com/t/1255104#reply0",
-   "title": "做了个 Agent 版的「Adobe + Office 全家桶」，能在 codex、claude code 中直接使用",
-   "titleEn": "",
-   "summary": "EasyRunCraft 整合 13 个开源编辑器，支持文档/表格/PDF 等，通过 MCP 接入 Agent，内置 AI 助手，手动编辑免费，AI 操作按积分计费。",
-   "type": "Web 应用",
-   "topic": "Agent 应用",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-07",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-11-07"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1255093#reply0",
-   "title": "做了个 Chrome 插件 LookRecipe：从网页图片提取提示词，再用自己的照片生成同款",
-   "titleEn": "",
-   "summary": "Chrome 插件 LookRecipe，从图片分析“摄影配方”（光线、构图等），支持编辑提示词并生成同款风格图，含人物卡、套图功能，积分制收费。",
-   "type": "浏览器插件",
-   "topic": "内容生成",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-07",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-07"
-  },
-  {
    "url": "https://brainpot.cloud/",
    "title": "Multiplayer Context：团队共享AI记忆库Brainpot",
    "titleEn": "Show HN: Multiplayer context – a brainpot if you will",
@@ -2354,20 +2378,6 @@
    "score": 9.2,
    "rel": 8,
    "firstSeen": "2026-10-31"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1254853#reply0",
-   "title": "做了个 5 MB 的原生 API 客户端 CurlGo，不自动装插件",
-   "titleEn": "",
-   "summary": "CurlGo 是一款面向 Agent 的 macOS 原生 API 客户端，安装包仅 4.97 MB。它集成 HTTP/SSE/WebSocket，支持导入 Postman/Bruno 集合及 curl 命令，断言检查通过后写入环境变量。严格不自动安装插件或修改 Copilot 配置，MIT 开源。",
-   "type": "桌面工具",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-06",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-06"
   },
   {
    "url": "https://sspai.com/post/118240",
@@ -2578,20 +2588,6 @@
    "score": 8.3,
    "rel": 6,
    "firstSeen": "2026-10-31"
-  },
-  {
-   "url": "https://github.com/harisharandangi/textocad",
-   "title": "TextoCAD：文本生成参数化 CAD 模型",
-   "titleEn": "Show HN: TextoCAD – Text to editable CAD (STEP/STL), runs locally with your key",
-   "summary": "开源文本转 CAD 引擎，用英语描述零件即可生成带命名尺寸的 CadQuery/OpenSCAD 脚本。支持导出 STEP/STL/GLB 格式，允许使用本地 API Key，用于 3D 打印和机械设计。",
-   "type": "模型与推理",
-   "topic": "AI 应用",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-03",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-03"
   },
   {
    "url": "https://www.v2ex.com/t/1253461#reply0",
