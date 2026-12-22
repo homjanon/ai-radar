@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-21 08:10",
+ "updated": "2026-12-22 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -60,6 +60,20 @@
    "firstSeen": "2026-12-21"
   },
   {
+   "url": "https://www.v2ex.com/t/1266475#reply1",
+   "title": "[开源] 顺手避个坑：为什么有的 Claude 体检把 Clash 198.18.0.1 误报成泄漏？我补了真实分流直测与 DNS 排查",
+   "titleEn": "",
+   "summary": "开源工具 ClaudeSOS 解决了 Clash/Mihomo 用户误报 198.18.0.1 为IP泄漏的问题。工具通过对比官方 trace、屏蔽 Fake-IP 及 CGNAT，提供0-100客观环境暴露指数，辅助排查 Claude 访问异常。",
+   "type": "其他",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-22",
+   "score": 8.1,
+   "rel": 6,
+   "firstSeen": "2026-12-22"
+  },
+  {
    "url": "https://www.v2ex.com/t/1265305#reply0",
    "title": "第 6 个月开始盈利，一年后为什么还没回本？我开源了一个 IAP 商业模型",
    "titleEn": "",
@@ -72,6 +86,20 @@
    "score": 9.3,
    "rel": 8,
    "firstSeen": "2026-12-17"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1266471#reply0",
+   "title": "即页，AI 时代，不定义页面，只定义工作",
+   "titleEn": "",
+   "summary": "开源 MCP 工具「即页」将 AI 生成的零散需求转化为可操作网页，人确认后 AI 读取结果继续工作。支持本地部署，通过 JSON 规格传递数据，解决了传统开发中反复沟通界面细节的低效问题。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-22",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-22"
   },
   {
    "url": "https://www.v2ex.com/t/1265549#reply0",
@@ -1610,20 +1638,6 @@
    "firstSeen": "2026-11-14"
   },
   {
-   "url": "https://www.v2ex.com/t/1257854#reply0",
-   "title": "YouTube Transcript Export：把单个视频的字幕导出成 TXT / Markdown / SRT / VTT",
-   "titleEn": "",
-   "summary": "浏览器扩展 YouTube Transcript Export 可将视频字幕导出为 TXT、Markdown、SRT、VTT 四种格式。实测发现 YouTube DOM 结构变更，旧选择器失效，新选择器针对 transcript-segment-view-model 进行适配。数据中心 IP 拉取字幕为空，需住宅 IP。Edge 商店审核中，Pro 版计划 19.9 元。",
-   "type": "浏览器插件",
-   "topic": "数据获取",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-18",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-18"
-  },
-  {
    "url": "https://www.v2ex.com/t/1257277#reply0",
    "title": "Story Timeline：把小说的设定和时间线存进 SQLite，让 AI 智能体通过 GraphQL 读写",
    "titleEn": "",
@@ -1678,20 +1692,6 @@
    "score": 8.2,
    "rel": 8,
    "firstSeen": "2026-11-15"
-  },
-  {
-   "url": "https://www.reddit.com/r/SideProject/comments/1xy2xw0/speeku_a_fully_offline_brazilian_portuguese/",
-   "title": "Speeku：完全离线运行的巴西葡萄牙语口语课程",
-   "titleEn": "Speeku - a fully offline Brazilian Portuguese course with a speaking check that runs on your phone",
-   "summary": "Speeku 是一款离线语言学习应用，包含 1,500 节课程和 16,500 道练习。其核心采用本地运行的 espeak-ng 和小模型进行口语发音对比，无需上传数据，实现真正的隐私保护。",
-   "type": "移动 App",
-   "topic": "端侧 AI",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-11-17",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-17"
   },
   {
    "url": "https://letthembuild.com",
