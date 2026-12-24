@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23 08:10",
+ "updated": "2026-12-24 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -18,6 +18,20 @@
  ],
  "cases": [
   {
+   "url": "https://www.v2ex.com/t/1267108#reply0",
+   "title": "分享一个自用 Agent 工作台，支持原生的御三家 CLI，极简&极低资源占用，支持远程，说话好听，不教你做事",
+   "titleEn": "",
+   "summary": "开源了名为 Magi Dock 的 Agent 工作台，支持原生 CLI 交互，按 Workspace 组织。具备极低资源占用、远程访问及跨机器同步功能，可管理多个 Agent 会话。",
+   "type": "Agent 工作流",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-24",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "url": "https://www.v2ex.com/t/1265833#reply0",
    "title": "开源了一个无向量库、单文件 SQLite 的 AI Agent 长期记忆 MCP 引擎 HaroMemory（Rust / 支持 iCloud 多机同步）",
    "titleEn": "",
@@ -32,6 +46,20 @@
    "firstSeen": "2026-12-19"
   },
   {
+   "url": "https://diting.aginx.net/blog/v0184-en.html",
+   "title": "Diting：基于 Rust 和 V8 的轻量级浏览器引擎",
+   "titleEn": "Show HN: Diting – 7.1 MB Rust+V8 browser engine hitting 88% on 47 WPT suites",
+   "summary": "Diting 是一个仅 7.1 MB 的 Rust 浏览器引擎，内置 V8。在 47 个 Web Platform 测试套件中达到 88% 通过率，内存占用远低于基于 Chromium 的方案。",
+   "type": "桌面工具",
+   "topic": "模型与推理",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-24",
+   "score": 8.2,
+   "rel": 8,
+   "firstSeen": "2026-12-24"
+  },
+  {
    "url": "https://www.v2ex.com/t/1265972#reply0",
    "title": "开源 Pilothouse｜一张架构图管十几个项目，手机上用 AI 排障，一键生成 Codex 工单",
    "titleEn": "",
@@ -44,6 +72,20 @@
    "score": 8.8,
    "rel": 8,
    "firstSeen": "2026-12-20"
+  },
+  {
+   "url": "https://github.com/Scalerize/InfiniteGpu",
+   "title": "InfiniteGPU：本地局域网分布式 LLM 推理工具",
+   "titleEn": "Show HN: InfiniteGPU splits a single LLM across a local network of shared PCs",
+   "summary": "InfiniteGPU 将单个大语言模型切分并部署在局域网内的多台普通 PC 上。通过聚合多机算力，实现无高性能硬件下的本地模型运行。",
+   "type": "桌面工具",
+   "topic": "模型与推理",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-24",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-24"
   },
   {
    "url": "https://www.v2ex.com/t/1266121#reply0",
@@ -1204,20 +1246,6 @@
    "firstSeen": "2026-11-24"
   },
   {
-   "url": "https://hypereffect.dev/demo/",
-   "title": "安全嵌入服务端驱动 UI 的声明式语言",
-   "titleEn": "Show HN: I made a language for apps to embed arbitrary server-driven UIs safely",
-   "summary": "作者设计了一种语言，允许应用安全嵌入任意服务端驱动的 UI。通过信号同步与元素声明，客户端无需硬编码界面，由服务端动态下发结构、绑定逻辑及校验规则。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-28",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-28"
-  },
-  {
    "url": "https://github.com/aigeano/kaju",
    "title": "Kaju：与 Claude Code 协同注释、评论及协作工具",
    "titleEn": "Show HN: Kaju – Annotate, comment and collaborate with Claude Code",
@@ -1330,20 +1358,6 @@
    "firstSeen": "2026-11-22"
   },
   {
-   "url": "https://dchub.cloud/connect",
-   "title": "DC Hub：数据中心与能源基础设施 MCP 服务器",
-   "titleEn": "Show HN: Data center, power, land, fiber and capacity",
-   "summary": "DC Hub 提供托管 MCP 服务器，整合数据中心、电力、土地、光纤及容量数据。支持 Claude、ChatGPT、Grok、VS Code 等客户端一键连接，通过 API 查询资源分布，辅助基础设施决策。",
-   "type": "Agent 工作流",
-   "topic": "MCP 生态",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-11-26",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-11-26"
-  },
-  {
    "url": "https://agentde.github.io/agentde/",
    "title": "AgentDE 原生 macOS 智能体管理应用",
    "titleEn": "Show HN: AgentDE, small and native macOS app for agent-heavy dev work",
@@ -1384,20 +1398,6 @@
    "score": 7.8,
    "rel": 8,
    "firstSeen": "2026-11-23"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1259258#reply0",
-   "title": "[分享创造] 做了套给 AI CLI 用的 iTerm2 配置，先解决日志太吵",
-   "titleEn": "",
-   "summary": "针对 AI Agent 长任务输出，优化 iTerm2 配置：通过 Triggers 对 ERROR/WARN 等关键词自动染色，映射 Shift+Enter 用于多行输入，支持 Cmd-click 解析路径和 Git SHA。旨在提升终端监控 Agent 任务的效率。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-11-24",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-11-24"
   },
   {
    "url": "https://github.com/buberlo/aaf-gate",
