@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-24 08:10",
+ "updated": "2026-12-25 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -18,6 +18,34 @@
  ],
  "cases": [
   {
+   "url": "https://www.v2ex.com/t/1267403#reply0",
+   "title": "做了个开源 Mac 应用，让 Claude Code 和 Codex 接力干活，最后由我验收文件",
+   "titleEn": "",
+   "summary": "开源 Mac 应用 Baton 支持多个 AI 助手（如 Claude Code、Codex）在同一任务中接力协作。支持设定角色长期偏好与当前任务隔离，提供文件变更审查界面，Apache 2.0 协议开源，适配 Apple Silicon。",
+   "type": "桌面工具",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-25",
+   "score": 9.0,
+   "rel": 8,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1267415#reply0",
+   "title": "做了一个开源的 AI 订阅比价与 API 中转站监测网站",
+   "titleEn": "",
+   "summary": "开源项目 AI Price Memory 上线，收录超 1000 家店铺及 2 万条 AI 订阅报价。系统实时监测 API 中转站的网络延迟、可用率及缓存命中，并通过特定图像生成测试评估模型输出质量，提供价格预警工具。",
+   "type": "Web 应用",
+   "topic": "效率工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-25",
+   "score": 8.3,
+   "rel": 6,
+   "firstSeen": "2026-12-25"
+  },
+  {
    "url": "https://www.v2ex.com/t/1267108#reply0",
    "title": "分享一个自用 Agent 工作台，支持原生的御三家 CLI，极简&极低资源占用，支持远程，说话好听，不教你做事",
    "titleEn": "",
@@ -30,6 +58,20 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-12-24"
+  },
+  {
+   "url": "https://github.com/Callix-Tools/callix",
+   "title": "Callix：基于 Rust 的多语言代码图谱分析工具",
+   "titleEn": "Show HN: Callix – a polyglot code graph built in Rust",
+   "summary": "Callix 是用 Rust 编写的多语言代码分析工具，支持解析 Python、TypeScript、Go、Rust、PHP、C、C++ 和 YAML。它将代码解析为共享的图 IR（中间表示），并内置类型检查器，无需安装额外的语言服务器即可进行跨语言分析。",
+   "type": "CLI 工具",
+   "topic": "开发工具",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-25",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-25"
   },
   {
    "url": "https://www.v2ex.com/t/1265833#reply0",
@@ -58,6 +100,33 @@
    "score": 8.2,
    "rel": 8,
    "firstSeen": "2026-12-24"
+  },
+  {
+   "url": "https://artspark.ai/knit/studio",
+   "title": "Show HN: I made a sweater that reacts and knits itself as you talk to it",
+   "titleEn": "",
+   "summary": "Warning: Target URL returned error 403: Forbidden ![Image 1: Icon for artspark.ai](https://artspark.ai/favicon.ico) ## artspark.ai ## Performing security verification This website uses a security ",
+   "type": "浏览器插件",
+   "topic": "",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-25",
+   "score": 7.8,
+   "firstSeen": "2026-12-25"
+  },
+  {
+   "url": "https://youcanevalthat.ai/",
+   "title": "You Can Eval That：AI 评估框架与指南",
+   "titleEn": "Show HN: You Can Eval That",
+   "summary": "You Can Eval That 是一个 AI 评估平台，提供可复现的测试用例，用于判断 AI 输出是否满足特定需求。涵盖正确性、写作风格、摘要、翻译、指令遵循、溯源、检索和提取等八个维度，并提供七步评估指南及交互演示。",
+   "type": "Web 应用",
+   "topic": "评估方法",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-25",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-25"
   },
   {
    "url": "https://www.v2ex.com/t/1265972#reply0",
@@ -266,20 +335,6 @@
    "firstSeen": "2026-12-21"
   },
   {
-   "url": "https://www.v2ex.com/t/1266135#reply0",
-   "title": "Unscreen 关停后，我做了一个免包月、免费无水印的在线 AI 视频去背景工具（支持透明 WebM / ProRes 4444）",
-   "titleEn": "",
-   "summary": "针对 Unscreen 关停后的市场空白，开发者推出在线 AI 视频去背景工具。支持导出真透明 Alpha 格式（WebM/ProRes 4444），免费版无水印且每日免费额度，付费按次计费，文件隐私处理仅存 24 小时。",
-   "type": "Web 应用",
-   "topic": "内容生成",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-21",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-12-21"
-  },
-  {
    "url": "https://www.v2ex.com/t/1264380#reply0",
    "title": "开源了一个 Google Antigravity 2.0 极简侧边栏任务启动台 agy-run（零配置支持 12+ 语言生态 + IDEA / VS Code，0 依赖 / 空闲 0 Token）",
    "titleEn": "",
@@ -292,20 +347,6 @@
    "score": 9.3,
    "rel": 8,
    "firstSeen": "2026-12-14"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1265991#reply0",
-   "title": "分享一个我做的 Herdr 插件，方便在多台机器上同时管理大量 Agent",
-   "titleEn": "",
-   "summary": "作者开源 Herdr Ultimate Sidebar 插件，支持在 8 台机器间管理 32 个 Agent，提供 Spaces 与 Agents 双面板，可监控分支、端口及连接状态。",
-   "type": "桌面工具",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-20",
-   "score": 7.5,
-   "rel": 8,
-   "firstSeen": "2026-12-20"
   },
   {
    "url": "https://www.v2ex.com/t/1263991#reply0",
@@ -432,20 +473,6 @@
    "score": 8.6,
    "rel": 8,
    "firstSeen": "2026-12-10"
-  },
-  {
-   "url": "https://superglass.dev/",
-   "title": "Superglass：支持 Agent 交互的 2D/3D 架构图绘制工具",
-   "titleEn": "Show HN: Superglass – 2D/3D Agent Friendly Diagramming for Software Factories",
-   "summary": "Superglass 是本地运行的图表工具，提供 CLI、MCP 接口及 AI Agent 技能支持。具备 2D/3D 层叠渲染和嵌套爆炸图功能，内置 AI 架构形状。Agent 可通过指令修改图表或解读项目架构，支持 CI 管道集成。",
-   "type": "桌面工具",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-12-14",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-12-14"
   },
   {
    "url": "https://github.com/AGI-CEO/AntiGravity-Game-Dev",
@@ -714,20 +741,6 @@
    "firstSeen": "2026-12-06"
   },
   {
-   "url": "https://www.v2ex.com/t/1263450#reply0",
-   "title": "做了 6 个免登录、纯浏览器本地运行的阅读与 MCP 小工具（Kindle/微信读书清洗、MCP 配置生成、挖空自测、卡片图）",
-   "titleEn": "",
-   "summary": "开发者推出了 6 款完全免费且纯前端本地运行的阅读与开发辅助小工具，涵盖 MCP 客户端配置生成、Kindle 笔记清洗、Anki 卡片生成等高频需求。",
-   "type": "Web 应用",
-   "topic": "效率工具",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-10",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-12-10"
-  },
-  {
    "url": "https://www.v2ex.com/t/1261728#reply0",
    "title": "[开源] cospan: 让 Codex、Claude Code 与 AGY 互相协作",
    "titleEn": "",
@@ -796,20 +809,6 @@
    "score": 8.6,
    "rel": 8,
    "firstSeen": "2026-12-05"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1263403#reply1",
-   "title": "新写了个查域名和全网用户名的站点 dotslug.com，支持 API/MCP，方便给新项目起名字用",
-   "titleEn": "",
-   "summary": "开发者上线 dotslug.com，支持批量查询 30 个域名后缀及社媒占用情况，提供 API 和 MCP 接口供 Agent 调用，网页免费限速，高级功能按点数付费。",
-   "type": "Web 应用",
-   "topic": "MCP 服务",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-12-09",
-   "score": 7.5,
-   "rel": 7,
-   "firstSeen": "2026-12-09"
   },
   {
    "url": "https://www.v2ex.com/t/1262430#reply2",
