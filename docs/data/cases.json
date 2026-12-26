@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25 08:10",
+ "updated": "2026-12-26 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -32,6 +32,34 @@
    "firstSeen": "2026-12-25"
   },
   {
+   "url": "https://github.com/blaneart/chatporteur",
+   "title": "Mac 本地运行 Mistral 5 Nano 与 Flash 推理引擎",
+   "titleEn": "Show HN: Mistral 5 Nano (58tok/s) and Flash (8.7 tok/s) on a 48 GB Mac",
+   "summary": "开发者构建专用Mistral推理引擎，在48GB Mac上实现Nano模型58tok/s及Flash模型8.7tok/s运行速度，支持图像输入、语音识别及LoRA适配器集成。",
+   "type": "其他",
+   "topic": "模型与推理",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-26",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1267695#reply2",
+   "title": "让 AI 写了一套 macOS 原生全家桶，先分享剪贴板管理器 ClipStack：零依赖、纯本地、开源免费（帖子也是 AI 写的）",
+   "titleEn": "",
+   "summary": "开发者利用 AI 编写 macOS 原生剪贴板管理工具 ClipStack。该应用支持双条目 Diff 对比、离线 OCR、JWT 解码及 AES 加密，通过 Homebrew 一键安装，代码全公开，展示了 AI 生成原生代码的完整流程。",
+   "type": "桌面工具",
+   "topic": "开源代码",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-26",
+   "score": 8.2,
+   "rel": 7,
+   "firstSeen": "2026-12-26"
+  },
+  {
    "url": "https://www.v2ex.com/t/1267415#reply0",
    "title": "做了一个开源的 AI 订阅比价与 API 中转站监测网站",
    "titleEn": "",
@@ -44,6 +72,20 @@
    "score": 8.3,
    "rel": 6,
    "firstSeen": "2026-12-25"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1267711#reply0",
+   "title": "PromptVV - AI 视频反推提示词工具网站，半年大更新：支持 1GB 长视频自动分段、对话换品、9 语种与远程 MCP",
+   "titleEn": "",
+   "summary": "工具网站 PromptVV 新增 1GB 长视频自动分段及 4 类方案对比指南。通过四层结构化输出拆解场景与运镜，支持 9 语种及对话式换品，提供 REST API 与远程 HTTP MCP 接口，适配主流视频生成模型。",
+   "type": "Web 应用",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-26",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-26"
   },
   {
    "url": "https://www.v2ex.com/t/1267108#reply0",
@@ -72,6 +114,34 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-12-25"
+  },
+  {
+   "url": "https://xrpc.sh/",
+   "title": "Xrpc.sh：面向AI Agent的零KYC多链RPC服务",
+   "titleEn": "Show HN: Xrpc.sh – Zero-KYC multi-chain RPC with MCP (21 tools), L402, and x402",
+   "summary": "Xrpc.sh提供15个网络的RPC服务，支持MCP协议接入21个区块链工具，并集成L402和x402支付机制，实现Agent自主付费，全程无需KYC或信用卡。",
+   "type": "其他",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-26",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-26"
+  },
+  {
+   "url": "https://rickshawbench.com/",
+   "title": "RickshawBench：AI 3D建模能力基准测试",
+   "titleEn": "Show HN: Which AI builds the best 3D models?",
+   "summary": "独立基准测试RickshawBench要求AI编码Agent使用Three.js或Blender从零构建3D三轮车。目前GPT-6.3以87.8%得分排名第一，累计1308票。",
+   "type": "Web 应用",
+   "topic": "工程实践",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-26",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-26"
   },
   {
    "url": "https://www.v2ex.com/t/1265833#reply0",
@@ -4045,20 +4115,6 @@
    "firstSeen": "2026-09-30"
   },
   {
-   "url": "https://github.com/proteus-evolve/Proteus",
-   "title": "Proteus：自我演化Agent Harness框架",
-   "titleEn": "Show HN: Proteus – A framework for harnesses that evolve their own source",
-   "summary": "开源Proteus框架支持任意Agent Harness的自我演化，通过插入、演化、测量流程，实现源代码的自动优化与性能提升。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-02",
-   "score": 7.6,
-   "rel": 9,
-   "firstSeen": "2026-10-02"
-  },
-  {
    "url": "https://apps.infinihash.com/",
    "title": "InfiniHash：由 AI Agent 端到端构建的合规工具商店",
    "titleEn": "Show HN: InfiniHash App Store – compliance tools built end-to-end by AI agents",
@@ -4153,61 +4209,6 @@
    "lastSeen": "2026-09-29",
    "firstSeen": "2026-09-29",
    "src": "apps",
-   "score": 7.7,
-   "rel": 8
-  },
-  {
-   "url": "https://www.v2ex.com/t/1245610#reply1",
-   "title": "不买 Figma 会员，也能给 vibe coding 作品配上设计流程：开源本地工具 local-figma",
-   "titleEn": "",
-   "summary": "开源工具 local-figma 将运行中的网页还原为可编辑设计稿，支持本地部署与多方案对比。兼容 Claude Code 等 Agent，无需付费 Figma 会员，设计文件不经过第三方服务器，旨在优化 Vibe Coding 的设计迭代流程。",
-   "type": "效率工具",
-   "topic": "工程实践",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-09-29",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-09-29"
-  },
-  {
-   "url": "https://www.reddit.com/r/SideProject/comments/1wtaenh/i_built_a_local_mcp_that_lets_standard_chatgpt/",
-   "title": "KV22Code：突破 Codex 限制的本机 MCP 编码助手基准测试",
-   "titleEn": "I built a local MCP that lets standard ChatGPT code on your computer — here’s a benchmark vs Codex",
-   "summary": "项目通过本地 MCP 接口让标准 ChatGPT 执行本地代码任务，提供与 Codex 的基准对比，旨在解决 Agent 使用限制问题，延长编码会话时长。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-09-29",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-09-29"
-  },
-  {
-   "url": "https://github.com/heuristicolab/ctxfw",
-   "title": "Ctxfw：裁剪 Agent 提示词 Token 的 AST 上下文防火墙",
-   "titleEn": "Show HN: Ctxfw – AST context firewall that cuts agent prompt tokens by 67%",
-   "summary": "开源项目 Ctxfw 利用抽象语法树技术过滤无关信息，宣称可将 AI Agent 提示词中的 Token 数量减少 67%，旨在降低推理成本并提升上下文相关性。",
-   "type": "Agent 工作流",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-09-29",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-09-29"
-  },
-  {
-   "url": "https://github.com/ahmed-alstaty/guardrails-plugin",
-   "title": "Claude Code 安全护栏插件：拦截危险指令并报告加载内容",
-   "titleEn": "Show HN: Guardrails for Claude Code: blocks rm -RF, reports what loaded",
-   "summary": "开发者推出针对 Claude Code 的 Guardrails 插件，核心功能是拦截 rm -RF 等破坏性命令并审计代理加载的资源。该工具旨在增强 AI 编程代理在本地环境操作的安全性，防止意外删除文件或执行恶意代码。",
-   "type": "CLI 工具",
-   "topic": "安全合规",
-   "block": "Show HN",
-   "lastSeen": "2026-09-29",
-   "firstSeen": "2026-09-29",
    "score": 7.7,
    "rel": 8
   }
