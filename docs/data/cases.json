@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-26 08:10",
+ "updated": "2026-12-27 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -18,6 +18,20 @@
  ],
  "cases": [
   {
+   "url": "https://www.v2ex.com/t/1267868#reply0",
+   "title": "做了一个免费在线国际象棋局势分析工具 ChessSolver，顺手把 MCP Server 也开源上线了",
+   "titleEn": "",
+   "summary": "开发 ChessSolver 在线国际象棋分析工具，基于 WebAssembly 运行 Stockfish，无需后端。配套开源 MCP Server，提供 3 个只读工具，支持 Cursor 等客户端接入，解决 AI 走非法着法问题，附送 #fen= 链接便于复盘。",
+   "type": "Web 应用",
+   "topic": "开源工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-27",
+   "score": 8.5,
+   "rel": 7,
+   "firstSeen": "2026-12-27"
+  },
+  {
    "url": "https://www.v2ex.com/t/1267403#reply0",
    "title": "做了个开源 Mac 应用，让 Claude Code 和 Codex 接力干活，最后由我验收文件",
    "titleEn": "",
@@ -30,6 +44,20 @@
    "score": 9.0,
    "rel": 8,
    "firstSeen": "2026-12-25"
+  },
+  {
+   "url": "https://github.com/boristsr/buncha.ai",
+   "title": "Buncha.ai：面向自托管的 AI 路由与资源共享工具",
+   "titleEn": "Show HN: Buncha.ai – AI Router Built for Self-Hosted AI with Sharing",
+   "summary": "开源 AGPL 协议工具 Buncha.ai 允许用户共享本地服务器与模型，支持 llama.cpp 等引擎，通过优先级调度防止后台任务抢占资源，提供 OpenAI 兼容 API 及 Web 管理界面。",
+   "type": "CLI 工具",
+   "topic": "工程实践",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-27",
+   "score": 8.4,
+   "rel": 9,
+   "firstSeen": "2026-12-27"
   },
   {
    "url": "https://github.com/blaneart/chatporteur",
@@ -86,6 +114,34 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-12-26"
+  },
+  {
+   "url": "https://github.com/ziolko/yolo",
+   "title": "YOLO：AI 辅助编写、原生速度运行的 macOS 编程语言",
+   "titleEn": "Show HN: YOLO – Personal software running at native speed",
+   "summary": "YOLO 是专为 AI 代码审查设计的编译型语言，配套 macOS 应用可让 AI Agent 编写沙箱程序并即时运行，支持创建飞行模拟器等小型工具。",
+   "type": "桌面工具",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-27",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-27"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1267862#reply0",
+   "title": "做了个离线 CLI，帮 Codex、Claude Code 和 Cursor 排查 MCP 和技能配置",
+   "titleEn": "",
+   "summary": "开发离线 CLI 工具 Agent Doctor，用于排查 Codex、Claude Code、Cursor 的 MCP 和技能配置问题。默认只读，不执行配置命令，可定位同名技能、脚本路径等误报。支持静态检查，不判断远端鉴权，需 Node.js 20+ 环境。",
+   "type": "CLI 工具",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-27",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-27"
   },
   {
    "url": "https://www.v2ex.com/t/1267108#reply0",
@@ -4073,20 +4129,6 @@
    "firstSeen": "2026-10-02"
   },
   {
-   "url": "https://proteus-evolve.github.io/dsh-self-improvement.html",
-   "title": "Proteus：DeepSeek Harness自我演化音频处理能力",
-   "titleEn": "Show HN: Proteus – Can DeepSeek Harness evolve itself to handle audio?",
-   "summary": "Proteus框架展示DeepSeek Harness 30个回合自我演化过程，自主开发音频输入及转录功能，并发现完美外部分数并非充分证据。",
-   "type": "模型与推理",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-02",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-02"
-  },
-  {
    "url": "https://github.com/spenmcke/compress",
    "title": "Everest：节省 30% Codex 费用的令牌压缩 CLI",
    "titleEn": "Show HN: Free token compression CLI, saves codex bills by 30%",
@@ -4169,48 +4211,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-09-30"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1245942#reply0",
-   "title": "我为了做高效的牛马，做了一个 Codex 远程 App，支持手机网页，支持 ACP 比如 Copilot 和 Agents API",
-   "titleEn": "",
-   "summary": "开发者基于 Azure VM 部署 Codex，通过 WebSocket 代理实现移动端访问，支持 ACP 协议。该方案允许用户自费使用云端算力，规避 ChatGPT/Copilot 订阅费用，实现更开放的 Agent 工作环境。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-01",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-01"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1245729#reply0",
-   "title": "分享下最近 skillsgist 的更新 - 一款轻量的私有 Agent Skills 仓库",
-   "titleEn": "",
-   "summary": "开源项目 skillsgist 是一个基于 Cloudflare 的私有 Agent Skills 仓库，部署仅需 Worker、D1 和 R2。支持 npx 安装，实现 skills.sh 发现协议，适用于团队内部共享非公开技能，默认配置即可在免费版运行。",
-   "type": "Agent 工作流",
-   "topic": "Agent 生态",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-09-30",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-09-30"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1245576#reply1",
-   "title": "做了个漫画生成器：基于 HF AI Comic Factory，补了角色一致性和故事连续性",
-   "titleEn": "",
-   "summary": "基于 Hugging Face AI Comic Factory 进行产品化改造，解决角色形象漂移与故事连贯性差的问题。通过先拆解角色分镜、建立视觉参考，强化故事到多格页面的连续感，站点 comicfactory.app 开放体验。",
-   "type": "内容生成",
-   "topic": "模型应用",
-   "block": "V2EX 分享创造",
-   "lastSeen": "2026-09-29",
-   "firstSeen": "2026-09-29",
-   "src": "apps",
-   "score": 7.7,
-   "rel": 8
   }
  ]
 }
