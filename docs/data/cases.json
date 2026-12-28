@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27 08:10",
+ "updated": "2026-12-28 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -17,6 +17,20 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://github.com/kklemon/gpucc",
+   "title": "gpucc：运行在 GPU 上的 C 语言编译器",
+   "titleEn": "Show HN: gpucc – A C compiler that runs on the GPU",
+   "summary": "实验性 C99/GNU-C 编译器，其预处理、解析、优化及代码生成全流程均在 NVIDIA GPU 上通过 CUDA 执行，主机 CPU 不参与任何编译逻辑，支持 ELF 输出。",
+   "type": "CLI 工具",
+   "topic": "模型与推理",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-28",
+   "score": 8.6,
+   "rel": 8,
+   "firstSeen": "2026-12-28"
+  },
   {
    "url": "https://www.v2ex.com/t/1267868#reply0",
    "title": "做了一个免费在线国际象棋局势分析工具 ChessSolver，顺手把 MCP Server 也开源上线了",
@@ -58,6 +72,48 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-12-27"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1268008#reply0",
+   "title": "[开源] 电脑上的 AI 说文件发了，微信里却没收到，怎么取回原件？",
+   "titleEn": "",
+   "summary": "作者开源了微信桥工具，将 AI 找到文件、接口受理和手机打开原件三步分离。支持通过“投递记录”查看最近 8 条消息，若附件发送失败可自动将原件放入个人工作台供查找和补发。",
+   "type": "其他",
+   "topic": "Agent 工作流",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-28",
+   "score": 8.0,
+   "rel": 7,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1267998#reply2",
+   "title": "给微信补上了一套个人开发者 API",
+   "titleEn": "",
+   "summary": "chatvault-mcp 为微信提供结构化数据 API，支持索引、增量更新及实时语音通话。实测 240 万条消息搜索仅需 0.2 秒，支持 MCP、REST、CLI 及事件驱动，不逆向客户端协议。",
+   "type": "其他",
+   "topic": "Agent 工作流",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-28",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-28"
+  },
+  {
+   "url": "https://versyx.digital/versyxdesk/",
+   "title": "VersyxDesk – 为人类与 AI 设计的远程桌面",
+   "titleEn": "Show HN: VersyxDesk – Remote desktop, built for humans and AI",
+   "summary": "一款开源远程桌面工具，主打人机协同交互，内置 AI 副驾驶功能，支持宿主应用连接。目前处于 v0.1.36 版本，提供基准测试与详细的安全架构说明。",
+   "type": "桌面工具",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-28",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-28"
   },
   {
    "url": "https://github.com/blaneart/chatporteur",
@@ -3905,20 +3961,6 @@
    "firstSeen": "2026-10-08"
   },
   {
-   "url": "https://github.com/franzenzenhofer/whitedeck",
-   "title": "Whitedeck：生成黑白 Keynote 风格幻灯片的 Claude Skill",
-   "titleEn": "Show HN: Whitedeck – Black on White Keynote Like Slides Claude Skill",
-   "summary": "开源工具 Whitedeck 作为 Claude Skill，支持跨 macOS/Linux/Windows 运行，基于 Node.js 生成类似 Keynote 的黑底白字幻灯片，代码通过 CI 测试。",
-   "type": "内容生成",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-08",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-08"
-  },
-  {
    "url": "https://www.bountyindex.in/mcp",
    "title": "展示支持 MCP 协议的漏洞赏金索引服务",
    "titleEn": "Show HN: MCP v2 on bountyindex.in, 14 tool calls,happy bug hunting",
@@ -3945,20 +3987,6 @@
    "score": 8.4,
    "rel": 9,
    "firstSeen": "2026-10-05"
-  },
-  {
-   "url": "https://agentability.org/",
-   "title": "AgentAbility：AI 智能体每日执行 10 项网络事务实验",
-   "titleEn": "Show HN: An AI agent runs ten web errands a day, every transcript published",
-   "summary": "AgentAbility 是一个开源实验，记录一个 AI 智能体每天执行 10 项网络事务的过程，并公开所有转录记录。该项目探索智能体在现实网络环境中的能力边界，发布内容包括案例展示、指南及方法论，旨在通过透明化智能体行为来评估其可靠性与自主性。",
-   "type": "Agent 工作流",
-   "topic": "Agent 实验",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-07",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-07"
   },
   {
    "url": "https://www.sortbot.io",
@@ -3999,20 +4027,6 @@
    "src": "apps",
    "lastSeen": "2026-10-05",
    "score": 7.8,
-   "rel": 8,
-   "firstSeen": "2026-10-05"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1246418#reply0",
-   "title": "开源 Bibo：成本极低，内置笔记、文件、任务和日历的 personal agent",
-   "titleEn": "",
-   "summary": "开源个人代理 Bibo 采用沙箱按需启动机制降低运行成本，集成笔记、文件、任务管理界面，支持自建部署与数据隔离。",
-   "type": "Web 应用",
-   "topic": "Agent 框架",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-05",
-   "score": 7.7,
    "rel": 8,
    "firstSeen": "2026-10-05"
   },
@@ -4112,20 +4126,6 @@
    "lastSeen": "2026-10-02",
    "score": 7.8,
    "rel": 7,
-   "firstSeen": "2026-10-02"
-  },
-  {
-   "url": "https://grist.lol/",
-   "title": "Grist：基于Opencode v2的开源编码框架",
-   "titleEn": "Show HN: Grist, open source coding harness",
-   "summary": "开发者构建Grist，利用Jevo模型路由任务至DeepSeek或Opus 5.5，分四层处理以降低成本，并结合Sol-Pi方法论优化效率。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-02",
-   "score": 7.7,
-   "rel": 8,
    "firstSeen": "2026-10-02"
   },
   {
