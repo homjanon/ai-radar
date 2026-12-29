@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-28 08:10",
+ "updated": "2026-12-29 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -30,6 +30,20 @@
    "score": 8.6,
    "rel": 8,
    "firstSeen": "2026-12-28"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1268336#reply0",
+   "title": "做了一个让 AI 看影视剧的工具 Film2Doc：用多模态模型把电影/电视剧的视听内容转成可检索 Markdown",
+   "titleEn": "",
+   "summary": "作者开源工具 Film2Doc，利用多模态模型将影视视听内容转为带时间码的 Markdown。该工具实现镜头、画面、台词和声音四轨记录，支持离线搜索、同步回看及跨集剧情分析，已完成 13 部影视实测。",
+   "type": "Web 应用",
+   "topic": "多模态应用",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-29",
+   "score": 8.2,
+   "rel": 8,
+   "firstSeen": "2026-12-29"
   },
   {
    "url": "https://www.v2ex.com/t/1267868#reply0",
@@ -3937,20 +3951,6 @@
    "title": "Show HN：Railcode 内部软件安全云",
    "titleEn": "Show HN: Railcode – Secure cloud for internal software",
    "summary": "Railcode 被形容为“内部 Vercel”，解决员工使用 Claude Code 或 Codex 构建工具后难以安全共享的问题。平台允许公司安全托管内部应用和 Agent，促进团队间协作与访问控制。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-08",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-08"
-  },
-  {
-   "url": "https://sheetrelay.com/",
-   "title": "Show HN：SheetRelay 表格转 API 服务",
-   "titleEn": "Show HN: SheetRelay – Google Sheets as a back end for web pages and AI agents",
-   "summary": "SheetRelay 将 Google Sheets 转化为 API，供网页和 AI Agent 使用。无需预先建立表格，Agent 可根据需求自动创建并管理数据。允许用户设定访问规则，实现结构化数据交互。",
    "type": "Agent 工作流",
    "topic": "Agent 框架",
    "block": "Show HN",
