@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-29 08:10",
+ "updated": "2026-12-30 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -17,6 +17,20 @@
   "移动 App"
  ],
  "cases": [
+  {
+   "url": "https://kuber.studio/math/",
+   "title": "Kuber's Maths：基于 WASM Lean 编译器的 Agent 数学工作流",
+   "titleEn": "Show HN: Kuber's Maths – my agentic math work with a WASM Lean Compiler",
+   "summary": "个人数学研究平台，利用多 Agent 加速猜想验证、证明编写及结果编译。集成 WASM 版本的 Lean 编译器，将猜想、部分结果、证明及验证过程集中归档。旨在解决传统同行评审不适合 Agent 工作流的问题，提供开放交互接口。",
+   "type": "Web 应用",
+   "topic": "Agent 应用",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-30",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2026-12-30"
+  },
   {
    "url": "https://github.com/kklemon/gpucc",
    "title": "gpucc：运行在 GPU 上的 C 语言编译器",
@@ -44,6 +58,20 @@
    "score": 8.2,
    "rel": 8,
    "firstSeen": "2026-12-29"
+  },
+  {
+   "url": "https://cursormesh.app/",
+   "title": "CursorMesh：多 Agent 并行控制 Chrome 的可视化光标工具",
+   "titleEn": "Show HN: CursorMesh – Visible multi-agent AI cursors for real Chrome and Edge",
+   "summary": "浏览器插件，允许同时连接多个 AI Agent（如 Claude Code、Cursor 等）在 Chrome/Edge 中并行操作。通过颜色编码的虚拟光标展示各 Agent 状态，支持本地 MCP 桥接、域名白名单及敏感操作确认，不占用物理鼠标。",
+   "type": "浏览器插件",
+   "topic": "Agent 框架",
+   "block": "Show HN",
+   "src": "apps",
+   "lastSeen": "2026-12-30",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2026-12-30"
   },
   {
    "url": "https://www.v2ex.com/t/1267868#reply0",
@@ -3611,20 +3639,6 @@
    "firstSeen": "2026-10-15"
   },
   {
-   "url": "https://www.v2ex.com/t/1248856#reply0",
-   "title": "做了个让照片替你吵架的小网站 Bad Times AI，猫狗也能上场",
-   "titleEn": "",
-   "summary": "Bad Times AI提供照片转视频的“吵架式表演”生成服务，支持人物、宠物及宝宝三种模板。用户只需上传照片即可生成10秒或完整版视频，无需提示词，支持下载无水印竖屏MP4，具备两种复刻方式。",
-   "type": "Web 应用",
-   "topic": "内容生成",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-15",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-15"
-  },
-  {
    "url": "https://www.reddit.com/r/SideProject/comments/1x4g9c2/i_rebuilt_a_mac_app_i_released_11_years_ago_this/",
    "title": "重建并开源 11 年前 Mac 应用 Kitty Launcher",
    "titleEn": "I rebuilt a Mac app I released 11 years ago. This time, I’m giving it away.",
@@ -3944,20 +3958,6 @@
    "lastSeen": "2026-10-08",
    "score": 7.8,
    "rel": 7,
-   "firstSeen": "2026-10-08"
-  },
-  {
-   "url": "https://railcode.dev/",
-   "title": "Show HN：Railcode 内部软件安全云",
-   "titleEn": "Show HN: Railcode – Secure cloud for internal software",
-   "summary": "Railcode 被形容为“内部 Vercel”，解决员工使用 Claude Code 或 Codex 构建工具后难以安全共享的问题。平台允许公司安全托管内部应用和 Agent，促进团队间协作与访问控制。",
-   "type": "Agent 工作流",
-   "topic": "Agent 框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-08",
-   "score": 7.7,
-   "rel": 8,
    "firstSeen": "2026-10-08"
   },
   {
