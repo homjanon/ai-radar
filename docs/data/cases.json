@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-30 08:10",
+ "updated": "2026-12-31 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -18,6 +18,34 @@
  ],
  "cases": [
   {
+   "url": "https://www.v2ex.com/t/1268898#reply0",
+   "title": "[送 30 个 14 天 Pro 体验] 给之前做的「红研」插件开源了零 Cookie 本地 MCP，直接让 Claude Code / Cursor / 豆包分析小红书、抖音、B 站和 YouTube",
+   "titleEn": "",
+   "summary": "开源零 Cookie 本地 MCP 工具 hongyan-mcp，支持五平台内容提取。采用纯 Python 标准库及 Native Messaging 桥接，大载荷落盘节省 80%+ 上下文 Token，内置离线 Whisper 及 Agent Skills，降低风控与 Token 成本。",
+   "type": "其他",
+   "topic": "开源生态",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-31",
+   "score": 10.0,
+   "rel": 9,
+   "firstSeen": "2026-12-31"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1268897#reply3",
+   "title": "[开源分享]AI 聚合邮箱，这次不一样~",
+   "titleEn": "",
+   "summary": "开源 AI 聚合邮箱客户端 onemail，集成 Codex/Claude Code CLI 实现自然语言邮件管理。支持通过 IM 工具（飞书/QQ）接收 AI 筛选的重要邮件通知，具备主题换肤、插件市场及自动化规则功能，官网与 GitHub 均已上线。",
+   "type": "效率工具",
+   "topic": "效率工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-31",
+   "score": 9.0,
+   "rel": 8,
+   "firstSeen": "2026-12-31"
+  },
+  {
    "url": "https://kuber.studio/math/",
    "title": "Kuber's Maths：基于 WASM Lean 编译器的 Agent 数学工作流",
    "titleEn": "Show HN: Kuber's Maths – my agentic math work with a WASM Lean Compiler",
@@ -30,6 +58,20 @@
    "score": 8.7,
    "rel": 9,
    "firstSeen": "2026-12-30"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1268908#reply0",
+   "title": "做了一个 Windows 桌面 CUA「Commi」：不只是 Siri，直接看屏帮你干活（1 分钟演示）",
+   "titleEn": "",
+   "summary": "开发者推出 Windows 桌面 CUA 工具 Commi，主打轻量级屏幕理解与交互。区别于重模型的 SkyDive，Commi 支持双向 MCP 接口、本地 Agent 协作，强调快捷键优先、误触率低及全流程可回溯，目前未开源。",
+   "type": "桌面工具",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2026-12-31",
+   "score": 8.0,
+   "rel": 8,
+   "firstSeen": "2026-12-31"
   },
   {
    "url": "https://github.com/kklemon/gpucc",
@@ -3513,20 +3555,6 @@
    "firstSeen": "2026-10-16"
   },
   {
-   "url": "https://www.v2ex.com/t/1249433#reply0",
-   "title": "做了个有点偏门的小网站，用两张照片生成丧尸情侣重逢视频",
-   "titleEn": "",
-   "summary": "网站 Zombie Couple Video 接收两张照片，利用 MiniMax H3 和 Seedance 2.0 生成 10-15 秒丧尸情侣重逢短片。技术栈含 TanStack Start，按积分付费，无订阅。",
-   "type": "Web 应用",
-   "topic": "内容生成",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-17",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-17"
-  },
-  {
    "url": "https://github.com/andrewfader/blokkily",
    "title": "Blokkily：支持 MCP 的图案优先实验性数字音频工作站",
    "titleEn": "Show HN: An experimental pattern-first DAW that supports MCP",
@@ -3609,34 +3637,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-10-14"
-  },
-  {
-   "url": "https://github.com/aisixteen/fantastic",
-   "title": "Fantastic Canvas：基于 Erlang 元运行时的 AI Agent 多态软件框架",
-   "titleEn": "Show HN: Fantastic Canvas",
-   "summary": "开发者发布 Fantastic Canvas，一种基于 Erlang 式元运行时的 AI 框架。它将人类、Agent 和工具置于同等地位，提供 CLI 编码和空间画布模式。支持视觉化构建系统，如生成 UI 和控制 Manim/Blender 动画。",
-   "type": "Agent 工作流",
-   "topic": "Agent 架构",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-15",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-15"
-  },
-  {
-   "url": "https://www.reddit.com/r/SideProject/comments/1x6581t/from_a_sketch_to_a_mobile_app_then_dark_mode_in/",
-   "title": "RNBlocks：从草图到移动应用的 AI Agent 开发工作室",
-   "titleEn": "From a sketch to a mobile app, then dark mode in the same conversation",
-   "summary": "RNBlocks 是一个针对 iOS/Android 的 AI 开发工作室。用户可上传草图，Agent 生成应用预览，并支持在同一对话中调整交互逻辑（如点击行为）和切换深色模式，最终导出代码。",
-   "type": "Web 应用",
-   "topic": "AI 开发工具",
-   "block": "r/SideProject",
-   "src": "apps",
-   "lastSeen": "2026-10-15",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-15"
   },
   {
    "url": "https://www.reddit.com/r/SideProject/comments/1x4g9c2/i_rebuilt_a_mac_app_i_released_11_years_ago_this/",
