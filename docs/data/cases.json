@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-31 08:10",
+ "updated": "2027-01-01 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -46,6 +46,20 @@
    "firstSeen": "2026-12-31"
   },
   {
+   "url": "https://www.v2ex.com/t/1269173#reply0",
+   "title": "用开源可商用组件拼了两套本地工具：零 AI 畸变电商出图（rembg）+ 公开网页转表格（Crawl4AI），分享 CPU 实测与合规避坑",
+   "titleEn": "",
+   "summary": "基于开源可商用组件开发了零畸变电商出图与公开网页转表格两款 Python CLI 工具，文章详细测试了 CPU 耗时并对上游抠图模型的开源协议合规性进行了深度排查。",
+   "type": "CLI 工具",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2027-01-01",
+   "score": 8.7,
+   "rel": 6,
+   "firstSeen": "2027-01-01"
+  },
+  {
    "url": "https://kuber.studio/math/",
    "title": "Kuber's Maths：基于 WASM Lean 编译器的 Agent 数学工作流",
    "titleEn": "Show HN: Kuber's Maths – my agentic math work with a WASM Lean Compiler",
@@ -60,6 +74,20 @@
    "firstSeen": "2026-12-30"
   },
   {
+   "url": "https://www.v2ex.com/t/1269186#reply0",
+   "title": "用 Tauri 2 + Rust 写了款本地离线 PDF 工具箱 KiwiDoc：24 项功能 + 本地 ONNX AI + 内置 MCP",
+   "titleEn": "",
+   "summary": "基于 Tauri 2 与 Rust 开发的 100% 本地离线 PDF 工具箱 KiwiDoc，集成 24 项高频编辑与转换功能，内置本地 ONNX AI 模型及用于对接 AI 助手的 MCP 协议。",
+   "type": "桌面工具",
+   "topic": "桌面工具",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2027-01-01",
+   "score": 8.1,
+   "rel": 7,
+   "firstSeen": "2027-01-01"
+  },
+  {
    "url": "https://www.v2ex.com/t/1268908#reply0",
    "title": "做了一个 Windows 桌面 CUA「Commi」：不只是 Siri，直接看屏帮你干活（1 分钟演示）",
    "titleEn": "",
@@ -72,6 +100,34 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-12-31"
+  },
+  {
+   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
+   "title": "Spaces 应用：OpenEvals/local-llm-leaderboard",
+   "titleEn": "",
+   "summary": "Hugging Face 上的 OpenEvals/local-llm-leaderboard 空间应用，专注于本地大模型的评测与排行榜展示。",
+   "type": "Web 应用",
+   "topic": "模型评测",
+   "block": "HF Spaces",
+   "src": "apps",
+   "lastSeen": "2027-01-01",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2027-01-01"
+  },
+  {
+   "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
+   "title": "Spaces 应用：harness-hub/harness-leaderboard",
+   "titleEn": "",
+   "summary": "基于 Docker 部署的 Harness 评测与排行榜应用，展示各类 Agent 运行时的性能对照数据。",
+   "type": "Web 应用",
+   "topic": "Agent 框架",
+   "block": "HF Spaces",
+   "src": "apps",
+   "lastSeen": "2027-01-01",
+   "score": 7.7,
+   "rel": 8,
+   "firstSeen": "2027-01-01"
   },
   {
    "url": "https://github.com/kklemon/gpucc",
@@ -3415,20 +3471,6 @@
    "firstSeen": "2026-10-18"
   },
   {
-   "url": "https://github.com/ehnruiz/claude-skills",
-   "title": "Claude Code 技能与钩子：验证修复后测试失效",
-   "titleEn": "Show HN: Claude Code skills and hooks that prove a fix's test fails without it",
-   "summary": "GitHub 仓库发布了一套针对 Claude Code 的技能与钩子（Skills and Hooks），核心功能是自动化验证在移除修复补丁后，相关测试用例确实会失败，从而证明修复的有效性。",
-   "type": "CLI 工具",
-   "topic": "工程实践",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-20",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-20"
-  },
-  {
    "url": "https://www.reddit.com/r/SideProject/comments/1x4dci1/i_built_tincan_let_your_coding_agent_talk_to_your/",
    "title": "tincan：支持多 Coding Agent 点对点协作的开源工具",
    "titleEn": "I built tincan: let your coding agent talk to your teammate's coding agent, peer to peer (free, open source)",
@@ -3471,20 +3513,6 @@
    "firstSeen": "2026-10-14"
   },
   {
-   "url": "https://github.com/finereli/whatsapp-mcp",
-   "title": "基于 Cloudflare 的免费 WhatsApp MCP 服务",
-   "titleEn": "Show HN: WhatsApp MCP running free on Cloudflare",
-   "summary": "开发者构建了运行在 Cloudflare 上的免费 WhatsApp MCP 服务，支持个人账号接入，并关联 Google 账号以获取联系人名称，便于 AI 代理操作。",
-   "type": "Web 应用",
-   "topic": "MCP 生态",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-19",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-19"
-  },
-  {
    "url": "https://www.v2ex.com/t/1248837#reply0",
    "title": "基于 pi 以及地图做了一个实体店选址地图",
    "titleEn": "",
@@ -3497,34 +3525,6 @@
    "score": 8.7,
    "rel": 9,
    "firstSeen": "2026-10-15"
-  },
-  {
-   "url": "https://primerkit.ai/",
-   "title": "PrimerKit：面向金融市场的 Agent 执行环境",
-   "titleEn": "Show HN: PrimerKit, financial market work at agent speed",
-   "summary": "为 AI Agent 提供金融数据研究、交易测试及订单执行的运行环境。强调人机协作安全，要求每笔真实订单均需用户手动确认，记录完整运行日志，不自动生成交易策略。",
-   "type": "其他",
-   "topic": "Agent 应用",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-18",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-18"
-  },
-  {
-   "url": "https://www.v2ex.com/t/1249660#reply0",
-   "title": "vibestead/Vibe 村，面向 Vibe Coding 的像素风村庄经营游戏，写代码，建家园",
-   "titleEn": "",
-   "summary": "Vibestead是一款像素风村庄经营游戏，支持连接CLI同步AI编程用量（如Codex、Claude Code）兑换游戏钻石。具备生产线、自动化等经营玩法，旨在结合Vibe Coding与游戏化奖励。",
-   "type": "Web 应用",
-   "topic": "开发者工具",
-   "block": "V2EX 分享创造",
-   "src": "apps",
-   "lastSeen": "2026-10-18",
-   "score": 7.7,
-   "rel": 9,
-   "firstSeen": "2026-10-18"
   },
   {
    "url": "https://www.v2ex.com/t/1247744#reply0",
