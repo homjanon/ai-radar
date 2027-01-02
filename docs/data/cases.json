@@ -1,5 +1,5 @@
 {
- "updated": "2027-01-01 08:10",
+ "updated": "2027-01-02 08:10",
  "count": 300,
  "types": [
   "Agent 工作流",
@@ -32,6 +32,34 @@
    "firstSeen": "2026-12-31"
   },
   {
+   "url": "https://www.v2ex.com/t/1269341#reply0",
+   "title": "Mearl 3.16：复用 Chrome 登录态给 AI Agent 调接口——兼容 OpenCLI / bb-browser，新增免开标签页 CSRF 注入与后台 Cookie 保活",
+   "titleEn": "",
+   "summary": "开源扩展 Mearl v3.16 支持 AI Agent 复用浏览器登录态。内置 1200+ OpenCLI 适配器兼容层，新增后台 Cookie 保活机制。接口直调无需开标签页，适配企业 OA 等老系统接入 Agent 场景。",
+   "type": "浏览器插件",
+   "topic": "Agent 框架",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2027-01-02",
+   "score": 8.7,
+   "rel": 9,
+   "firstSeen": "2027-01-02"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1269354#reply0",
+   "title": "复盘 13,200 次多轮编程真实账单（35 亿+ Token）：面向国内 Windows/Mac 开发者的 DeepSeek 桌面工作台 DSH Studio",
+   "titleEn": "",
+   "summary": "基于 13,200 次真实编程调用复盘 DeepSeek Harness。前缀缓存命中率 98.9%，输出 Token 占比仅 0.32%。优化后同等任务 Token 消耗降 45%，闲时叠加缓存命中下 1 元可用超 1,300 万 Token。",
+   "type": "桌面工具",
+   "topic": "工程实践",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2027-01-02",
+   "score": 8.6,
+   "rel": 8,
+   "firstSeen": "2027-01-02"
+  },
+  {
    "url": "https://www.v2ex.com/t/1268897#reply3",
    "title": "[开源分享]AI 聚合邮箱，这次不一样~",
    "titleEn": "",
@@ -58,6 +86,20 @@
    "score": 8.7,
    "rel": 6,
    "firstSeen": "2027-01-01"
+  },
+  {
+   "url": "https://www.v2ex.com/t/1269340#reply0",
+   "title": "新年第一天，我把 Dot 拉进了微信桥！",
+   "titleEn": "",
+   "summary": "开源工具微信桥新增 ChatGPT Dot 接入，支持云端 AI 助手加入微信私聊或协作群。本地 Codex 与云端 Dot 可在同一群内交互，消息经本机微信桥路由，需电脑、微信桥及 Dot 同时在线。",
+   "type": "CLI 工具",
+   "topic": "Agent 工作流",
+   "block": "V2EX 分享创造",
+   "src": "apps",
+   "lastSeen": "2027-01-02",
+   "score": 7.9,
+   "rel": 8,
+   "firstSeen": "2027-01-02"
   },
   {
    "url": "https://kuber.studio/math/",
@@ -100,34 +142,6 @@
    "score": 8.0,
    "rel": 8,
    "firstSeen": "2026-12-31"
-  },
-  {
-   "url": "https://huggingface.co/spaces/OpenEvals/local-llm-leaderboard",
-   "title": "Spaces 应用：OpenEvals/local-llm-leaderboard",
-   "titleEn": "",
-   "summary": "Hugging Face 上的 OpenEvals/local-llm-leaderboard 空间应用，专注于本地大模型的评测与排行榜展示。",
-   "type": "Web 应用",
-   "topic": "模型评测",
-   "block": "HF Spaces",
-   "src": "apps",
-   "lastSeen": "2027-01-01",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2027-01-01"
-  },
-  {
-   "url": "https://huggingface.co/spaces/harness-hub/harness-leaderboard",
-   "title": "Spaces 应用：harness-hub/harness-leaderboard",
-   "titleEn": "",
-   "summary": "基于 Docker 部署的 Harness 评测与排行榜应用，展示各类 Agent 运行时的性能对照数据。",
-   "type": "Web 应用",
-   "topic": "Agent 框架",
-   "block": "HF Spaces",
-   "src": "apps",
-   "lastSeen": "2027-01-01",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2027-01-01"
   },
   {
    "url": "https://github.com/kklemon/gpucc",
@@ -3441,20 +3455,6 @@
    "score": 9.2,
    "rel": 9,
    "firstSeen": "2026-10-16"
-  },
-  {
-   "url": "https://github.com/XAGI-Lab/melra",
-   "title": "Melra：暂停模糊MCP写操作以防止盲目重试",
-   "titleEn": "Show HN: Melra – pause ambiguous MCP writes instead of blindly retrying",
-   "summary": "Melra是一个alpha阶段的本地运行时工具，旨在拦截MCP（模型上下文协议）中的模糊写操作，通过暂停和人工审批机制防止AI智能体在执行破坏性操作时盲目重试，支持命令白名单。",
-   "type": "CLI 工具",
-   "topic": "Agent框架",
-   "block": "Show HN",
-   "src": "apps",
-   "lastSeen": "2026-10-21",
-   "score": 7.7,
-   "rel": 8,
-   "firstSeen": "2026-10-21"
   },
   {
    "url": "https://vstorm-co.github.io/vstormos-landing/",
